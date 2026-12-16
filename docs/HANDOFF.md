@@ -4,12 +4,13 @@ A [identidade editorial](editorial/README.md) está documentada. O
 [mapa inicial](editorial/episodios-iniciais.md) é provisório. O
 [TODO](todo.json) registra as prioridades.
 
-**Próximo passo** · EF-004. Abra a política da USCCB e identifique a edição
-brasileira candidata com sua ficha editorial. Registre na
-[biblioteca](editorial/referencias.md) os termos vigentes aplicáveis a
-narração, texto na tela, legendas e compilação. Se o acesso continuar
-bloqueado, avance em EF-005 com fichas de referências e redação própria.
-A escrita de episódios completos fica para depois da revisão do recorte.
+**Próximo passo** · EF-004 e EF-005. Obter a ficha de créditos da edição
+CNBB e os termos oficiais indicados na [biblioteca](editorial/referencias.md).
+Conferir as [seis fichas](editorial/fichas.md) com a edição e as notas,
+começando por Gn 2,4 e 4,8. Revisar a proposta de dividir EP-02 em
+Gn 3,24 com o responsável antes de mudar o catálogo ou escrever roteiros.
+
+[Registro das fichas](handoffs/2026-12-16-fichas.md)
 
 A [pesquisa audiovisual](producao/README.md) foi concluída. EF-007 aguarda
 a decisão sobre um piloto curto. Antes de implementar, consulte a

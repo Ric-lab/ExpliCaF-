@@ -23,13 +23,15 @@
       "id": "EF-004",
       "titulo": "Conferir edição católica de referência e condições de uso audiovisual",
       "responsavel": null,
-      "status": "a_fazer"
+      "status": "bloqueada",
+      "bloqueio": "Proxy HTTP 403 nas fontes oficiais. Faltam ficha editorial e termos de uso."
     },
     {
       "id": "EF-005",
       "titulo": "Preparar fichas de pesquisa dos seis blocos e revisar o recorte provisório",
-      "responsavel": null,
-      "status": "a_fazer"
+      "responsavel": "Codex",
+      "status": "em_andamento",
+      "progresso": "Seis fichas preliminares e revisão de cortes em docs/editorial/fichas.md. Falta cotejo e decisão sobre EP-02."
     },
     {
       "id": "EF-006",

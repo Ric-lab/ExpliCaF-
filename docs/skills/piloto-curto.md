@@ -68,7 +68,12 @@ ajuda a localizar erros de palavras. Só a escuta avalia semelhança e ritmo.
 
 Use apenas voz autorizada. Rode a síntese e a transcrição sem rede.
 Mantenha referências, perfis, transcrições privadas, prévias e HTML com
-áudio incorporado fora do Git e de diretórios públicos.
+áudio incorporado fora do Git e de diretórios públicos. Para evitar timbre
+robótico, selecione uma janela expressiva da gravação de referência (por
+exemplo, `35–45 s` de `referencia-E`, mais variada que os primeiros 10 s)
+e evite pitch-shift agressivo (TD-PSOLA/Praat) ou gate espectral STFT
+pesado; prefira prosódia nativa do modelo com masterização limpa (high-pass
+suave, EQ leve e compressão gentil).
 
 ## Revisão
 
@@ -79,8 +84,10 @@ Retenção real exige dados de audiência. Quantidade de cortes não a mede.
 
 ## Revisão após o piloto de Noé
 
-Antes de gerar imagens, aplicar a [direção artística](../editorial/README.md).
-Nunca dar um rosto a Deus. Planejar a abertura e a última frase juntas.
-Escrever o que muda para o personagem a cada cena. Cortar pedidos de
+Antes de gerar imagens, aplicar a [direção artística](../editorial/README.md)
+usando as pranchas originais de Noé como referência direta de estilo
+(**fotorrealismo cinematográfico 35mm**, sem aparência de pintura a óleo ou
+ilustração). Nunca dar um rosto a Deus. Planejar a abertura e a última frase
+juntas. Escrever o que muda para o personagem a cada cena. Cortar pedidos de
 atenção quando a própria ação já instiga curiosidade. Marcar as mudanças
 de intenção vocal no texto e retirar as marcações antes da síntese.

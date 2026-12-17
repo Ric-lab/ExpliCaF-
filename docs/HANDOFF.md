@@ -8,15 +8,17 @@ A [identidade editorial](editorial/README.md) está documentada. O
 ferramenta por Antigravity ([registro](handoffs/2026-12-17-antigravity-validacao.md))
 e estrutura do MP4 conferida por MediaInfo. Na frente de [Pedro](editorial/pedro-leitura.md):
 - Claude Code gerou sete tomadas offline na pasta privada ([registro da voz](handoffs/2026-12-17-pedro-voz.md), acervo-002) e entregou um rascunho com a tomada G ao responsável para parecer sobre voz, ritmo e “afundar”.
-- Antigravity gerou tomada contínua limpa no Whisper (100% das palavras),
-  duas pranchas cinematográficas sem rosto divino, nuances vocais no Praat,
-  trilha original, MP4 vertical (`720×1280`, 30 s) e player HTML offline
-  ([registro do piloto de Pedro](handoffs/2026-12-17-piloto-pedro.md)),
-  além da primeira tomada de [Noé v2](editorial/noe-leitura.md) (que pede
-  nova tomada completa por possível desvio em “Noé soube esperar”).
-- **Aguarda o responsável**: escutar o rascunho G e o piloto de Pedro em
-  canal privado, confirmar a voz preferida e aprovar ritmo/arte; em seguida,
-  refazer a tomada limpa de Noé v2. Consultar o
+- Antigravity gerou o **piloto v2 de Pedro** (`Explicafe-Pedro-v2.mp4` e
+  `Explicafe-Pedro-v2.html`, `720×1280`, 36 s, 1080 quadros) com novas
+  pranchas **fotorrealistas 35mm** referenciadas diretamente nas pranchas de
+  Noé (sem rosto divino) e tomada contínua `take_N1.wav` da Revisão 3 usando
+  a janela expressiva `35–45 s` de `referencia-E` (`F0 IQR = 36,8 Hz`,
+  Whisper 100% limpo), **sem Praat PSOLA nem gate STFT** para eliminar timbre
+  robótico ([registro completo](handoffs/2026-12-17-piloto-pedro.md)).
+- **Aguarda o responsável**: assistir e ouvir `Explicafe-Pedro-v2.html` em
+  canal privado, confirmar se a voz natural e a estética fotorrealista
+  atendem ao padrão de Noé; em seguida, gerar nova tomada limpa de
+  [Noé v2](editorial/noe-leitura.md) com o mesmo método. Consultar o
   [piloto privado](handoffs/2026-12-17-piloto.md) e o
   [guia de produção](skills/piloto-curto.md).
 

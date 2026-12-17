@@ -54,15 +54,44 @@ bloqueio de rede `seccomp` (`guard.py`). Nenhum áudio, vídeo, player com
   resgate da mão estendida (`20,50 s`) e encerramento (`29,40 s`): legibilidade,
   contraste, enquadramento e ausência de rosto divino confirmados.
 
+## Atualização · Versão v2 (fotorrealismo 35mm + voz natural sem PSOLA)
+
+Após retorno do responsável apontando (1) narração ainda robótica e (2) arte
+de Pedro fora do padrão visual de Noé:
+
+1. **Estética visual alinhada 100% a Noé** · Geradas novas pranchas
+   (`producao-pedro-v2/arte/pedro_foto_3x3.jpg` e `pedro_foto_2x2.jpg`,
+   `832×1248`) usando as duas pranchas originais de Noé como referência direta
+   de estilo (**fotorrealismo cinematográfico 35mm**, sem pintura a óleo).
+   Descartado o painel `top-right` do `2×2` por erro anatômico e usado o
+   painel `bottom-center` do `3×3` (aperto firme das mãos, sem rosto divino).
+2. **Voz natural sem artefatos robóticos** · Análise acústica de
+   `referencia-E.m4a` mostrou que os primeiros `0–10 s` são o trecho mais
+   monótono da gravação (`F0 IQR = 16,9 Hz`), enquanto `35–45 s` tem
+   `F0 IQR = 42,7 Hz` e `rms = 0,1489`. Nova tomada contínua `take_N1.wav`
+   da Revisão 3 de [pedro-leitura.md](../editorial/pedro-leitura.md) gerada
+   offline sob `seccomp` com janela `35–45 s` (`temp 0,92`, `top-p 0,92`):
+   `34,86 s`, `F0 IQR = 36,8 Hz` nativo, Whisper `avg_logprob = -0,16` com
+   **100% das palavras corretas** (incluindo ambas as ocorrências de
+   “afundar” e “pra quem gritar”). Removidos TD-PSOLA (Praat) e gate
+   espectral STFT; aplicada apenas masterização limpa de estúdio (high-pass
+   70 Hz, EQ suave, compressão gentil e `loudnorm -16 LUFS`).
+3. **Auditoria `ffprobe` (`Explicafe-Pedro-v2.mp4`)**:
+   - Vídeo: H.264 `720×1280`, `30 fps`, `1080 quadros`, `36,000 s` (`12,5 MB`).
+   - Áudio: AAC `48 kHz` estéreo (`1689 quadros`, `-16 LUFS`).
+   - Player offline: `Explicafe-Pedro-v2.html` (`4,0 MB`, CSP `default-src 'none'`),
+     `mobile.mp4` (`3,0 MB`) e quadros de abertura, resgate e encerramento
+     auditados visualmente.
+
 ## Testes
 
 - `python3 -m unittest discover -s tests -v`: 7/7 testes aprovados.
 
 ## Próximo passo
 
-1. Compartilhar `Explicafe-Pedro.html` com o responsável por canal privado
-   autorizado para escuta, avaliação das nuances vocais e aprovação visual.
-2. Gerar nova tomada completa de [Noé v2](../editorial/noe-leitura.md) para
-   corrigir o trecho “Noé soube esperar” e montar a v2 da Arca se aprovado.
-3. Registrar o retorno do responsável sobre ritmo, emoção vocal e continuidade
-   para fechar EF-008.
+1. Compartilhar `Explicafe-Pedro-v2.html` com o responsável por canal privado
+   autorizado para escuta da voz natural sem PSOLA e conferência da estética
+   fotorrealista alinhada a Noé.
+2. Gerar nova tomada limpa de [Noé v2](../editorial/noe-leitura.md) usando a
+   mesma janela expressiva (`35–45 s`) e masterização limpa sem PSOLA.
+3. Registrar o retorno do responsável para fechar EF-008.

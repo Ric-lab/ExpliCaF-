@@ -35,8 +35,10 @@ o sentido próprio de suas narrativas e o compromisso de cobrir todo o cânon.
 inclusive capas, reflexos e formas sugeridas em nuvens ou luz. Mostrar a
 ação divina por seus efeitos na criação, pelo som e pelas reações humanas.
 
-O piloto de Noé é a referência visual atual. Usar pintura cinematográfica,
-texturas naturais e mudanças de luz que acompanhem a história.
+O piloto de Noé é a referência visual atual. Usar **fotorrealismo
+cinematográfico 35mm** (mesma fotografia, lentes, texturas de pele/água/madeira
+e iluminação das pranchas originais de Noé; evitar aparência de pintura a óleo
+ou ilustração) com mudanças de luz que acompanhem a história.
 
 ## Estrutura dos episódios
 

@@ -7,3 +7,7 @@ Cada arquivo registra uma passagem de trabalho. Comece pelo
 - [24/11/2026 · Identidade editorial](2026-11-24-identidade-editorial.md)
 - [24/11/2026 · Pesquisa audiovisual](2026-11-24-pesquisa-audiovisual.md)
 - [24/11/2026 · Central de produção](2026-11-24-central-producao.md)
+- [16/12/2026 · Fichas](2026-12-16-fichas.md)
+- [17/12/2026 · Piloto curto](2026-12-17-piloto.md)
+- [17/12/2026 · Voz de Pedro](2026-12-17-pedro-voz.md)
+- [17/12/2026 · Validação no Antigravity](2026-12-17-antigravity-validacao.md)

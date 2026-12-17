@@ -5,12 +5,14 @@ A [identidade editorial](editorial/README.md) está documentada. O
 [TODO](todo.json) registra as prioridades.
 
 **Próximo passo** · EF-008. Montagem offline da Arca validada em segunda
-ferramenta (Antigravity) e roteiros de [Pedro](editorial/pedro-leitura.md) e
-[Noé](editorial/noe-leitura.md) revisados ([registro da validação](handoffs/2026-12-17-antigravity-validacao.md)).
-Agora gerar tomadas vocais offline (referência E, com nuances naturais) para
-os textos revisados, criar as artes cinematográficas de Pedro (mão estendida
-e reação dele, sem dar rosto a Deus) e montar MP4 + player offline para escuta
-do responsável. Consultar o [piloto privado anterior](handoffs/2026-12-17-piloto.md)
+ferramenta por Antigravity ([registro](handoffs/2026-12-17-antigravity-validacao.md))
+e estrutura do MP4 conferida por MediaInfo. Sete tomadas offline da
+[leitura de Pedro](editorial/pedro-leitura.md) estão na pasta privada
+([registro da voz](handoffs/2026-12-17-pedro-voz.md)): o responsável escuta
+C e G e confirma “afundar”. Com a tomada aprovada, criar a arte de Pedro
+(mão estendida e reação dele, sem dar rosto a Deus) e montar MP4 e player
+offline sobre os tempos medidos. Tomadas da [nova leitura de Noé](editorial/noe-leitura.md)
+ainda não foram geradas. Consultar o [piloto privado](handoffs/2026-12-17-piloto.md)
 e o [guia de produção](skills/piloto-curto.md).
 
 **Pesquisa paralela** · EF-004 e EF-005. Obter a ficha de créditos da edição

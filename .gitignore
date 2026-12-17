@@ -12,3 +12,6 @@ __pycache__/
 Explicafe-*.html
 scratch/
 continuidade/
+
+# Sala de exibição: vídeos em avaliação, abertos por decisão do responsável (decisão 005).
+!preview/sala/*.mp4

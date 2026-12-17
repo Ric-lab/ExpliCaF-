@@ -53,7 +53,7 @@
       "titulo": "Executar piloto audiovisual aprovado e validar em duas ferramentas",
       "responsavel": "Antigravity",
       "status": "em_andamento",
-      "progresso": "Arca remontada no Antigravity e conferida por MediaInfo. Pedro: roteiro rev. 3, tomada G recomendada, rascunho montado em composicoes/pedro com HyperFrames local e entregue como player HTML. Faltam parecer do responsável, arte final de Pedro e tomadas de Noé.",
+      "progresso": "Arca validada offline no Antigravity e MediaInfo. Claude Code gerou 7 tomadas de Pedro (C e G recomendadas, acervo-002) e montou a composição editável composicoes/pedro (HyperFrames local, player HTML). Antigravity gerou arte cinematográfica de Pedro sem rosto divino, piloto MP4 30 s + player HTML offline e tomada inicial de Noé v2. Próximo: levar a arte do Antigravity para a composição; aguarda parecer do responsável e nova tomada limpa de Noé v2.",
       "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/2"
     },
     {

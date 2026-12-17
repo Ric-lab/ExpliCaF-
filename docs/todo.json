@@ -11,7 +11,7 @@
       "titulo": "Ativar GitHub Pages e confirmar a primeira publicação da prévia",
       "responsavel": null,
       "status": "bloqueada",
-      "bloqueio": "Aguardando configuração administrativa do GitHub Pages."
+      "bloqueio": "Fonte do Pages já em GitHub Actions (17/12). O workflow montou a prévia, mas o deploy foi recusado: o ambiente github-pages não aceita a branch preview. Falta em Settings → Environments → github-pages → Deployment branches incluir preview, e depois reexecutar o workflow."
     },
     {
       "id": "EF-003",

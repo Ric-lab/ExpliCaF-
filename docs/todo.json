@@ -9,9 +9,9 @@
     {
       "id": "EF-002",
       "titulo": "Ativar GitHub Pages e confirmar a primeira publicação da prévia",
-      "responsavel": null,
-      "status": "bloqueada",
-      "bloqueio": "Fonte do Pages já em GitHub Actions (17/12). O workflow montou a prévia, mas o deploy foi recusado: o ambiente github-pages não aceita a branch preview. Falta em Settings → Environments → github-pages → Deployment branches incluir preview, e depois reexecutar o workflow."
+      "responsavel": "Claude Code",
+      "status": "concluida",
+      "progresso": "Pages ativado com fonte GitHub Actions e ambiente github-pages liberado para preview (17/12). Deploy do commit 82a99cb concluído em https://ric-lab.github.io/ExpliCaF-/, com a sala em /sala/."
     },
     {
       "id": "EF-003",

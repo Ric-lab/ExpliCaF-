@@ -20,6 +20,9 @@ h2{font:italic 600 24px/1.1 Fraunces,Georgia,serif;margin:14px 2px 4px}
 article p{margin:0 2px;color:#b9cad1;font-size:15px}
 .tag{display:inline-block;margin:10px 2px 0;padding:3px 10px;border-radius:99px;background:var(--mar);color:var(--ouro);font-size:13px}
 .voltar{display:inline-flex;align-items:center;min-height:44px;margin-bottom:12px;padding:0 16px;border:1px solid #ffffff40;border-radius:99px;color:var(--ink);text-decoration:none;font-weight:600}.voltar:hover,.voltar:focus-visible{background:#ffffff14;outline:2px solid var(--ouro);outline-offset:2px}
+.opcoes{display:flex;flex-wrap:wrap;gap:8px;margin:12px 2px 2px}
+.opcoes button{flex:1 1 auto;min-height:38px;padding:6px 12px;border:1px solid #ffffff30;border-radius:10px;background:#10293d;color:var(--ink);font:600 13px/1.2 "Source Sans 3",system-ui,sans-serif;cursor:pointer}
+.opcoes button[aria-pressed="true"]{background:var(--ouro);color:#06111c;border-color:var(--ouro)}
 footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-size:13px}
 </style>
 </head>
@@ -31,10 +34,15 @@ footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-s
 </header>
 <main>
 <article>
-<video controls playsinline preload="metadata" poster="pedro-v2.jpg" src="pedro-v2.mp4"></video>
-<h2>Pedro e a confiança (v2)</h2>
-<p>Mateus 14,22–33 · 0:36 · voz natural sem PSOLA (janela 35–45 s), fotorrealismo 35mm, roteiro revisão 3.</p>
-<span class="tag">Nova versão: estética de Noé</span>
+<video id="vid-pedro-60s" controls playsinline preload="metadata" poster="pedro-60s.jpg" src="pedro-60s-voz-a.mp4"></video>
+<h2>Pedro e a confiança · 60 s</h2>
+<p id="desc-pedro-60s">Mateus 14,22–33 · 1:00 · 16 cenas fotorrealistas 35mm. Troque a voz abaixo sem perder o ponto:</p>
+<div class="opcoes" role="group" aria-label="Opções de áudio do Pedro 60s">
+<button type="button" aria-pressed="true" data-src="pedro-60s-voz-a.mp4" data-info="Voz A · Conversa natural (124 Hz, 100% limpa no Whisper, sem PSOLA).">Voz A · Conversa</button>
+<button type="button" aria-pressed="false" data-src="pedro-60s-voz-b.mp4" data-info="Voz B · Referência E grave da Arca (110 Hz, masterização limpa sem PSOLA).">Voz B · Ref E grave</button>
+<button type="button" aria-pressed="false" data-src="pedro-60s-voz-c.mp4" data-info="Voz C · Conversa encorpada (EQ quente de rádio + trilha mais presente).">Voz C · EQ quente</button>
+</div>
+<span class="tag">60 s · Compare 3 vozes</span>
 </article>
 <article>
 <video controls playsinline preload="metadata" poster="arca.jpg" src="arca.mp4"></video>
@@ -43,12 +51,24 @@ footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-s
 <span class="tag">Referência de arte</span>
 </article>
 <article>
-<video controls playsinline preload="metadata" poster="pedro.jpg" src="pedro.mp4"></video>
-<h2>Pedro e a confiança (rascunho G)</h2>
-<p>Mateus 14,22–33 · 0:32 · voz G, roteiro revisão 3.</p>
-<span class="tag">Rascunho: arte provisória</span>
+<video controls playsinline preload="metadata" poster="pedro-v2.jpg" src="pedro-v2.mp4"></video>
+<h2>Pedro e a confiança (v2 · 36 s)</h2>
+<p>Mateus 14,22–33 · 0:36 · fotorrealismo 35mm, teste anterior.</p>
+<span class="tag">Anterior: 36 s</span>
 </article>
 </main>
-<footer>Compare voz natural, ritmo e estética fotorrealista do Pedro v2 lado a lado com o piloto da Arca e o rascunho anterior.</footer>
+<footer>Troque entre Voz A, B e C no vídeo de 60 s para comparar qual timbre e ritmo soam mais naturais.</footer>
+<script>
+const v=document.getElementById('vid-pedro-60s'),d=document.getElementById('desc-pedro-60s'),bs=[...document.querySelectorAll('.opcoes button')];
+bs.forEach(b=>b.onclick=()=>{
+  if(b.getAttribute('aria-pressed')==='true')return;
+  const t=v.currentTime||0,playing=!v.paused;
+  bs.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  d.textContent=b.dataset.info;
+  v.src=b.dataset.src;
+  v.addEventListener('loadedmetadata',()=>{try{v.currentTime=Math.min(t,v.duration||t)}catch{}if(playing)v.play().catch(()=>{})},{once:true});
+  v.load();
+});
+</script>
 </body>
 </html>

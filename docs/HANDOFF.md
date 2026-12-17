@@ -8,13 +8,16 @@ A [identidade editorial](editorial/README.md) está documentada. O
 ferramenta por Antigravity ([registro](handoffs/2026-12-17-antigravity-validacao.md))
 e estrutura do MP4 conferida por MediaInfo. Na frente de [Pedro](editorial/pedro-leitura.md):
 - Claude Code gerou sete tomadas offline na pasta privada ([registro da voz](handoffs/2026-12-17-pedro-voz.md), acervo-002) e entregou um rascunho com a tomada G ao responsável para parecer sobre voz, ritmo e “afundar”.
-- Antigravity gerou o **piloto v2 de Pedro** (`Explicafe-Pedro-v2.mp4` e
-  `Explicafe-Pedro-v2.html`, `720×1280`, 36 s, 1080 quadros) com novas
-  pranchas **fotorrealistas 35mm** referenciadas diretamente nas pranchas de
-  Noé (sem rosto divino) e tomada contínua `take_N1.wav` da Revisão 3 usando
-  a janela expressiva `35–45 s` de `referencia-E` (`F0 IQR = 36,8 Hz`,
-  Whisper 100% limpo), **sem Praat PSOLA nem gate STFT** para eliminar timbre
-  robótico ([registro completo](handoffs/2026-12-17-piloto-pedro.md)).
+- Antigravity gerou o **vídeo de 60 s de Pedro** ([roteiro 60 s](editorial/pedro-60s.md),
+  16 cenas **fotorrealistas 35mm** alinhadas a Noé, sem rosto divino) com
+  **3 opções de áudio no timbre grave real** (sem Praat PSOLA nem gate STFT):
+  **Voz A** (`conversa.m4a`, `123,7 Hz`, `IQR 32,6 Hz`, 100% limpa no Whisper),
+  **Voz B** (`referencia-E` oficial da Arca, `110,0 Hz`) e **Voz C** (Voz A
+  com EQ quente de rádio). Publicado na **Sala de Exibição**
+  (`https://ric-lab.github.io/ExpliCaF-/sala/`) com seletor instantâneo de
+  faixa mantendo o ponto do vídeo. O responsável informou que eventualmente
+  vai querer aparecer em vídeo (não precisa ser já), então abertura e fecho
+  foram planejados de forma modular.
 - **Edição conjunta**: o vídeo do Pedro também tem composição editável em
   [composicoes/pedro](../composicoes/pedro/index.html) ([skill HyperFrames](skills/hyperframes.md),
   [decisão 005](decisions/005-hyperframes-e-player.md)), ainda com pranchas

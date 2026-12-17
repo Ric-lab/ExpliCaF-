@@ -17,3 +17,10 @@ externos. A entrega pelo painel é autorizada pelo responsável e só a ele.
 **Consequência** · Composições e ferramentas vão para o GitHub. Voz, renders
 e players continuam privados. Os recursos de nuvem do HyperFrames ficam
 proibidos. [Skill](../skills/hyperframes.md)
+
+**Atualização em 17/12/2026** · O responsável decidiu que o material de
+trabalho é aberto aos três parceiros e pode ser publicado para avaliação.
+Vídeos e players em avaliação vão para a sala de exibição da prévia
+(`preview/sala`, servida em https://ric-lab.github.io/ExpliCaF-/sala/).
+Continuam fora do GitHub apenas a chave do acervo e credenciais. A
+publicação oficial de episódios segue exigindo aprovação explícita.

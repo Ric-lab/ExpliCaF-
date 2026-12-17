@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explicafé · sala de exibição</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#06111c;--ink:#eef3f5;--ouro:#ffd99a;--mar:#14324a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(ellipse at top,#1d3b46,var(--bg) 70%) fixed;color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+header{max-width:1240px;margin:0 auto;padding:28px 16px 8px}
+h1{font:italic 600 44px/1.05 Fraunces,Georgia,serif;margin:0;color:var(--ouro)}
+header p{margin:8px 0 0;color:#c9d7dd;max-width:60ch}
+main{max-width:1240px;margin:0 auto;padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px}
+article{background:#0b1d2cdd;border:1px solid #ffffff14;border-radius:18px;padding:14px}
+video{display:block;width:100%;aspect-ratio:9/16;background:#000;border-radius:12px}
+h2{font:italic 600 24px/1.1 Fraunces,Georgia,serif;margin:14px 2px 4px}
+article p{margin:0 2px;color:#b9cad1;font-size:15px}
+.tag{display:inline-block;margin:10px 2px 0;padding:3px 10px;border-radius:99px;background:var(--mar);color:var(--ouro);font-size:13px}
+footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>Explicafé</h1>
+<p>Vídeos em produção, para assistir direto aqui com som.</p>
+</header>
+<main>
+<article>
+<video controls playsinline preload="metadata" poster="pedro.jpg" src="pedro.mp4"></video>
+<h2>Pedro e a confiança</h2>
+<p>Mateus 14,22–33 · 0:32 · voz G, roteiro revisão 3.</p>
+<span class="tag">Rascunho: arte provisória</span>
+</article>
+<article>
+<video controls playsinline preload="metadata" poster="arca.jpg" src="arca.mp4"></video>
+<h2>O sumiço da pomba</h2>
+<p>Gênesis 8 · 0:30 · piloto da Arca.</p>
+<span class="tag">Referência de arte</span>
+</article>
+</main>
+<footer>Avalie voz, ritmo e roteiro do Pedro. A arte final seguirá a pintura do piloto de Noé.</footer>
+</body>
+</html>

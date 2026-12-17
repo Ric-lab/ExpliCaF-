@@ -11,7 +11,8 @@ de código aberto e sem custo. Decisão em
 | Item | Onde |
 | --- | --- |
 | `index.html` (cenas, tempos, legendas, animação), `preparar.sh`, `ferramentas/`, `player.py` | GitHub |
-| `assets/` (voz, fundo, pranchas), `renders/`, players HTML | Pasta privada, nunca no Git |
+| `assets/` (voz, fundo, pranchas), `renders/` | Pasta de produção, recriada por `preparar.sh` |
+| Vídeo para avaliação (MP4 432 × 768) | `preview/sala/`, com link na prévia |
 
 A voz vem do acervo cifrado. `preparar.sh` recria `assets/` a partir dele.
 
@@ -34,8 +35,9 @@ A voz vem do acervo cifrado. `preparar.sh` recria `assets/` a partir dele.
 5. Olhe os quadros com `npm run snapshot` antes de renderizar.
 6. `npm run render` grava `renders/Explicafe-<episodio>.mp4`.
 7. Gere o player com `python3 player.py renders/... SAIDA.html "Título" "Livro cap · 00:32"`
-   e entregue o HTML ao responsável no painel do seu ambiente. Ele não baixa
-   vídeos nem opera comandos.
+   e entregue o HTML ao responsável no painel do seu ambiente. Se o painel
+   recusar o tamanho, publique o MP4 em `preview/sala/` e atualize a página da
+   sala. Ele não baixa vídeos nem opera comandos.
 
 ## Regras
 

@@ -28,3 +28,12 @@ Para contexto histórico, começar pelas introduções e notas da edição,
 localizar a bibliografia que sustenta a afirmação e consultar fontes
 acadêmicas identificadas. Registrar autor, título, data, página e grau de
 consenso. Uma analogia e uma representação artística têm função ilustrativa.
+
+## Nova tentativa em 16/12/2026
+
+O proxy devolveu HTTP 403 para Edições CNBB, Permissões da USCCB e
+Gênesis 1 da NABRE. O resultado informa apenas uma restrição de acesso
+neste ambiente. A ficha editorial brasileira (ano, edição, ISBN, titular
+e página de créditos) continua pendente. Para ambas as fontes, seguem
+sem confirmação narração, tela, legendas, descrição e compilação.
+Registrar separadamente os termos das notas e do texto bíblico.

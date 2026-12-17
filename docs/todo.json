@@ -11,7 +11,7 @@
       "titulo": "Ativar GitHub Pages e confirmar a primeira publicação da prévia",
       "responsavel": null,
       "status": "bloqueada",
-      "bloqueio": "Aguardando configuração administrativa do GitHub Pages."
+      "bloqueio": "Fonte do Pages já em GitHub Actions (17/12). O workflow montou a prévia, mas o deploy foi recusado: o ambiente github-pages não aceita a branch preview. Falta em Settings → Environments → github-pages → Deployment branches incluir preview, e depois reexecutar o workflow."
     },
     {
       "id": "EF-003",
@@ -23,13 +23,17 @@
       "id": "EF-004",
       "titulo": "Conferir edição católica de referência e condições de uso audiovisual",
       "responsavel": null,
-      "status": "a_fazer"
+      "status": "bloqueada",
+      "bloqueio": "Proxy HTTP 403 nas fontes oficiais. Faltam ficha editorial e termos de uso.",
+      "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/1"
     },
     {
       "id": "EF-005",
       "titulo": "Preparar fichas de pesquisa dos seis blocos e revisar o recorte provisório",
-      "responsavel": null,
-      "status": "a_fazer"
+      "responsavel": "Codex",
+      "status": "em_andamento",
+      "progresso": "Seis fichas preliminares e revisão de cortes em docs/editorial/fichas.md. Falta cotejo e decisão sobre EP-02.",
+      "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/1"
     },
     {
       "id": "EF-006",
@@ -40,15 +44,17 @@
     {
       "id": "EF-007",
       "titulo": "Decidir sobre o piloto da arquitetura audiovisual",
-      "responsavel": null,
-      "status": "a_fazer"
+      "responsavel": "Codex",
+      "status": "concluida",
+      "progresso": "Piloto privado de 30 segundos. Arquitetura definitiva em avaliação."
     },
     {
       "id": "EF-008",
       "titulo": "Executar piloto audiovisual aprovado e validar em duas ferramentas",
-      "responsavel": null,
-      "status": "bloqueada",
-      "bloqueio": "Aguardando aprovação em EF-007."
+      "responsavel": "Antigravity",
+      "status": "em_andamento",
+      "progresso": "Arca validada offline no Antigravity e MediaInfo. Claude Code gerou 7 tomadas de Pedro (acervo-002) e a composição editável composicoes/pedro (HyperFrames). Antigravity gerou o piloto privado Pedro v2 (Revisão 3, 36 s, 1080 quadros, player HTML offline) com fotorrealismo 35mm alinhado a Noé (sem rosto divino) e voz contínua natural (janela 35–45 s de referencia-E, sem Praat PSOLA/STFT, Whisper 100%). Próximo: levar as pranchas fotorrealistas e take_N1.wav para a composição/novo acervo e colher parecer do responsável.",
+      "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/2"
     },
     {
       "id": "EF-009",

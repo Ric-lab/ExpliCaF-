@@ -8,8 +8,9 @@ A [identidade editorial](editorial/README.md) está documentada. O
 ferramenta por Antigravity ([registro](handoffs/2026-12-17-antigravity-validacao.md))
 e estrutura do MP4 conferida por MediaInfo. Sete tomadas offline da
 [leitura de Pedro](editorial/pedro-leitura.md) estão na pasta privada
-([registro da voz](handoffs/2026-12-17-pedro-voz.md)): o responsável escuta
-C e G e confirma “afundar”. Com a tomada aprovada, criar a arte de Pedro
+([registro da voz](handoffs/2026-12-17-pedro-voz.md)): um rascunho com a
+tomada G foi entregue ao responsável; aguardar o parecer sobre voz, ritmo e
+“afundar”. Com a tomada aprovada, criar a arte de Pedro
 (mão estendida e reação dele, sem dar rosto a Deus) e montar MP4 e player
 offline sobre os tempos medidos. Tomadas da [nova leitura de Noé](editorial/noe-leitura.md)
 ainda não foram geradas. Consultar o [piloto privado](handoffs/2026-12-17-piloto.md)

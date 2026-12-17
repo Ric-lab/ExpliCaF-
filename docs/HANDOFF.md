@@ -4,14 +4,16 @@ A [identidade editorial](editorial/README.md) está documentada. O
 [mapa inicial](editorial/episodios-iniciais.md) é provisório. O
 [TODO](todo.json) registra as prioridades.
 
-**Próximo passo** · EF-008. Montagem offline da Arca validada em segunda
-ferramenta (Antigravity) e roteiros de [Pedro](editorial/pedro-leitura.md) e
-[Noé](editorial/noe-leitura.md) revisados ([registro da validação](handoffs/2026-12-17-antigravity-validacao.md)).
-Agora gerar tomadas vocais offline (referência E, com nuances naturais) para
-os textos revisados, criar as artes cinematográficas de Pedro (mão estendida
-e reação dele, sem dar rosto a Deus) e montar MP4 + player offline para escuta
-do responsável. Consultar o [piloto privado anterior](handoffs/2026-12-17-piloto.md)
-e o [guia de produção](skills/piloto-curto.md).
+**Próximo passo** · EF-008. Piloto privado de [Pedro](editorial/pedro-leitura.md)
+(Mt 14,22–33) produzido offline no Antigravity com novas pranchas
+cinematográficas, nuances vocais no Praat, trilha original, MP4 vertical
+(`720×1280`, 30 s) e player HTML offline ([registro do piloto de Pedro](handoffs/2026-12-17-piloto-pedro.md)).
+Aguarda escuta e revisão do responsável por canal privado. A primeira tomada
+vocal de [Noé v2](editorial/noe-leitura.md) teve possível desvio em “Noé
+soube esperar” no Whisper offline e pede nova tomada completa antes de
+remontar a v2. Consultar também a [validação da Arca](handoffs/2026-12-17-antigravity-validacao.md),
+o [piloto privado anterior](handoffs/2026-12-17-piloto.md) e o
+[guia de produção](skills/piloto-curto.md).
 
 **Pesquisa paralela** · EF-004 e EF-005. Obter a ficha de créditos da edição
 CNBB e os termos oficiais indicados na [biblioteca](editorial/referencias.md).

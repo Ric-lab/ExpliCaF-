@@ -25,8 +25,10 @@ frase. Escreva a resposta antes de desenvolver a cena.
 
 Conte só os acontecimentos necessários para entender a resposta. Mostre o
 gesto que muda a situação. Explique por que ele importa no contexto do
-livro e tire dele uma aplicação concreta. Identifique a reflexão do narrador
-sem atribuir ao autor bíblico uma intenção que o texto deixa em aberto.
+livro e tire dele uma aplicação concreta. **Nunca fale em primeira pessoa
+(“eu”, “eu vejo”)** na locução; apresente o sentido e a aplicação da passagem
+de forma impessoal, sem atribuir ao autor bíblico uma intenção que o texto
+deixa em aberto.
 
 Leia a primeira e a última frase juntas. A última responde à primeira?
 Se a lição servir para qualquer história sem mudar uma palavra, volte ao

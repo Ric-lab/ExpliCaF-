@@ -11,7 +11,9 @@ Quem chega sem conhecer a Bíblia deve entender quem está em cena, o que
 está em jogo, por que os personagens agem e o que muda depois. Onde o texto
 deixa uma motivação em aberto, preserve essa abertura. A voz é acessível,
 informal, envolvente e bem-humorada, com respeito à inteligência do público
-e ao peso das cenas.
+e ao peso das cenas. **Nunca usar primeira pessoa do singular (“eu”, “eu vejo”,
+“eu explico”) na narração**: apresentar o sentido da passagem de forma direta
+e impessoal.
 
 Os episódios são verticais (9:16) para Reels, TikTok e YouTube Shorts.
 Cerca de dois minutos é o ponto de partida. A história dita o tempo e o

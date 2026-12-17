@@ -33,7 +33,7 @@ Quando os dois sobem no barco, o vento para, e os discípulos reconhecem quem Je
 
 **Tom próximo, resposta à pergunta**
 
-É aí que eu vejo a fé de Pedro. Ter fé não é nunca sentir medo, é saber pra quem gritar quando a água sobe.
+O sentido da passagem é a demonstração da fé de Pedro: uma fé que questiona, mas confia; uma fé que oscila, mas persevera, ainda que afundando, pois reconhece que a mão de Deus é a única e verdadeira opção para ser salvo.
 
 ## Nota editorial
 
@@ -43,9 +43,8 @@ Quando os dois sobem no barco, o vento para, e os discípulos reconhecem quem Je
   iniciativa de Pedro e chamado “vem” (28–29), vento, medo e clamor (30),
   resgate imediato antes da pergunta sobre a dúvida (31) e calmaria do vento
   com reconhecimento dos discípulos (32–33).
-- **Reflexão do narrador** · A conclusão (“É aí que eu vejo a fé de Pedro.
-  Ter fé não é nunca sentir medo, é saber pra quem gritar quando a água sobe.”)
-  é aplicação pessoal do narrador, identificada como tal na fala.
+- **Sentido e aplicação** · O fecho sintetiza o sentido da passagem de forma
+  impessoal (sem primeira pessoa “eu”, conforme diretriz permanente).
 - **Direção visual (ilustração)** · [Fotorrealismo cinematográfico 35mm](README.md)
   alinhado às pranchas originais de Noé, sem nunca dar rosto a Deus ou a Jesus
   (mão estendida no resgate, reações dos discípulos e de Pedro, lanterna e mar).

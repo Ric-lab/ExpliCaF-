@@ -25,7 +25,15 @@ Noé soube esperar. Pra gente também, perceber que as coisas estão melhorando 
 
 ## Nota editorial
 
-A folha indica o recuo das águas em Gn 8,11. Preservar a passagem do tempo
-entre a observação do solo, a secagem da terra e a ordem de saída em
-Gn 8,13–19. A saída permite que a família e os animais repovoem a terra.
-Representar a ordem pela reação de Noé, sem dar rosto a Deus.
+- **Texto bíblico (Gn 8,8–19)** · A folha de oliveira indica o recuo das
+  águas em Gn 8,11. Preservar a passagem do tempo entre a terceira soltura
+  da pomba (8,12), a remoção da cobertura e a observação do solo (8,13), a
+  secagem da terra (8,14) e a ordem divina de saída em Gn 8,15–19, que permite
+  à família e aos animais repovoarem a terra.
+- **Reflexão do narrador** · A aplicação final (“Pra gente também, perceber
+  que as coisas estão melhorando é diferente de saber que chegou a hora de
+  agir.”) é reflexão pessoal do narrador, distinta do texto bíblico.
+- **Direção visual (ilustração)** · Preservar a pintura cinematográfica das
+  duas pranchas do piloto de Noé e seguir a [direção artística](README.md):
+  representar a ordem de saída pela reação de Noé e pela luz, sem nunca dar
+  rosto a Deus.

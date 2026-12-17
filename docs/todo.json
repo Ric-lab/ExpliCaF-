@@ -51,9 +51,10 @@
     {
       "id": "EF-008",
       "titulo": "Executar piloto audiovisual aprovado e validar em duas ferramentas",
-      "responsavel": "Codex",
+      "responsavel": "Antigravity",
       "status": "em_andamento",
-      "progresso": "Piloto privado gerado e conferido. Arte de Noé adotada como referência. Testar pergunta, resposta e nuances vocais nos textos de Noé e Pedro. Falta validação em outra ferramenta."
+      "progresso": "Piloto da Arca remontado offline com seccomp em segunda ferramenta (Antigravity, 900 quadros / 30 s). Roteiros de Pedro (Mt 14,22–33) e Noé (Gn 8,8–19) revisados. Faltam novas tomadas vocais com nuances, arte de Pedro e escuta do responsável.",
+      "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/2"
     },
     {
       "id": "EF-009",

@@ -4,16 +4,21 @@ A [identidade editorial](editorial/README.md) está documentada. O
 [mapa inicial](editorial/episodios-iniciais.md) é provisório. O
 [TODO](todo.json) registra as prioridades.
 
-**Próximo passo** · EF-008. Piloto privado de [Pedro](editorial/pedro-leitura.md)
-(Mt 14,22–33) produzido offline no Antigravity com novas pranchas
-cinematográficas, nuances vocais no Praat, trilha original, MP4 vertical
-(`720×1280`, 30 s) e player HTML offline ([registro do piloto de Pedro](handoffs/2026-12-17-piloto-pedro.md)).
-Aguarda escuta e revisão do responsável por canal privado. A primeira tomada
-vocal de [Noé v2](editorial/noe-leitura.md) teve possível desvio em “Noé
-soube esperar” no Whisper offline e pede nova tomada completa antes de
-remontar a v2. Consultar também a [validação da Arca](handoffs/2026-12-17-antigravity-validacao.md),
-o [piloto privado anterior](handoffs/2026-12-17-piloto.md) e o
-[guia de produção](skills/piloto-curto.md).
+**Próximo passo** · EF-008. Montagem offline da Arca validada em segunda
+ferramenta por Antigravity ([registro](handoffs/2026-12-17-antigravity-validacao.md))
+e estrutura do MP4 conferida por MediaInfo. Na frente de [Pedro](editorial/pedro-leitura.md):
+- Claude Code gerou sete tomadas offline na pasta privada ([registro da voz](handoffs/2026-12-17-pedro-voz.md), acervo-002), recomendando C e G para escuta.
+- Antigravity gerou tomada contínua limpa no Whisper (100% das palavras),
+  duas pranchas cinematográficas sem rosto divino, nuances vocais no Praat,
+  trilha original, MP4 vertical (`720×1280`, 30 s) e player HTML offline
+  ([registro do piloto de Pedro](handoffs/2026-12-17-piloto-pedro.md)),
+  além da primeira tomada de [Noé v2](editorial/noe-leitura.md) (que pede
+  nova tomada completa por possível desvio em “Noé soube esperar”).
+- **Aguarda o responsável**: escutar as tomadas/piloto de Pedro em canal
+  privado, confirmar a voz preferida e aprovar ritmo/arte; em seguida,
+  refazer a tomada limpa de Noé v2. Consultar o
+  [piloto privado](handoffs/2026-12-17-piloto.md) e o
+  [guia de produção](skills/piloto-curto.md).
 
 **Pesquisa paralela** · EF-004 e EF-005. Obter a ficha de créditos da edição
 CNBB e os termos oficiais indicados na [biblioteca](editorial/referencias.md).

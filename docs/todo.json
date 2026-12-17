@@ -53,7 +53,7 @@
       "titulo": "Executar piloto audiovisual aprovado e validar em duas ferramentas",
       "responsavel": "Antigravity",
       "status": "em_andamento",
-      "progresso": "Montagem da Arca validada offline no Antigravity e piloto privado de Pedro (Mt 14,22–33, 30 s, 900 quadros, player HTML offline) produzido com nuances Praat e pranchas cinematográficas sem rosto divino. Aguarda escuta/revisão do responsável e nova tomada limpa de Noé v2.",
+      "progresso": "Arca validada offline no Antigravity e MediaInfo. Claude Code gerou 7 tomadas de Pedro (C e G recomendadas, acervo-002). Antigravity gerou arte cinematográfica de Pedro sem rosto divino, piloto MP4 30 s + player HTML offline e tomada inicial de Noé v2. Aguarda escuta do responsável e nova tomada limpa de Noé v2.",
       "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/2"
     },
     {

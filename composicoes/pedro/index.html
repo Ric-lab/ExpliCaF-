@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Explicafé · Pedro e a confiança (rascunho)</title>
+    <!-- Mídia privada: assets/ vem da pasta de produção (scripts/preparar_assets.sh) e nunca entra no Git. -->
+    <script src="assets/gsap.min.js"></script>
+    <style>
+      :root { --ground: #06111c; --ink: #ffffff; --ouro: #ffe6b0; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--ground); }
+      #root { position: relative; width: 100%; height: 100%; overflow: hidden; font-family: "DejaVu Sans", sans-serif; }
+      .clip { position: absolute; }
+      .cena { inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%; }
+      .fala { left: 130px; right: 240px; bottom: 700px; text-align: center; color: var(--ink); font-weight: 700;
+               font-size: 46px; line-height: 1.22; text-wrap: balance; text-shadow: 0 3px 0 #101010, 0 0 14px #000c; }
+      #rascunho { top: 330px; left: 0; right: 0; text-align: center; color: #ffffffa0; font-size: 34px; letter-spacing: 0.08em; }
+      #referencia { top: 430px; left: 0; right: 0; text-align: center; color: var(--ouro); font: italic 46px "DejaVu Serif", serif; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="32.4" data-width="1080" data-height="1920">
+      <img id="cena-01" class="clip cena" src="assets/arte/01.png" alt="" data-start="0.0" data-duration="4.4" data-track-index="1" />
+      <img id="cena-02" class="clip cena" src="assets/arte/02.png" alt="" data-start="4.4" data-duration="4.6" data-track-index="1" />
+      <img id="cena-03" class="clip cena" src="assets/arte/03.png" alt="" data-start="9.0" data-duration="6.3" data-track-index="1" />
+      <img id="cena-04" class="clip cena" src="assets/arte/04.png" alt="" data-start="15.3" data-duration="1.1" data-track-index="1" />
+      <img id="cena-05" class="clip cena" src="assets/arte/05.png" alt="" data-start="16.4" data-duration="4.3" data-track-index="1" />
+      <img id="cena-06" class="clip cena" src="assets/arte/06.png" alt="" data-start="20.7" data-duration="1.2" data-track-index="1" />
+      <img id="cena-07" class="clip cena" src="assets/arte/07.png" alt="" data-start="21.9" data-duration="5.1" data-track-index="1" />
+      <img id="cena-08" class="clip cena" src="assets/arte/08.png" alt="" data-start="27.0" data-duration="5.4" data-track-index="1" />
+      <p id="fala-00" class="clip fala" data-start="0.0" data-duration="4.2" data-track-index="2">O que Pedro nos ensina sobre a fé justamente quando começa a afundar?</p>
+      <p id="fala-01" class="clip fala" data-start="4.6" data-duration="2.0" data-track-index="2">No meio da noite, com o barco lutando contra o vento,</p>
+      <p id="fala-02" class="clip fala" data-start="6.6" data-duration="2.3" data-track-index="2">Jesus vem andando sobre o mar.</p>
+      <p id="fala-03" class="clip fala" data-start="9.1" data-duration="3.3" data-track-index="2">Pedro pede: se é o Senhor, manda eu ir até aí.</p>
+      <p id="fala-04" class="clip fala" data-start="12.5" data-duration="2.5" data-track-index="2">Jesus responde: vem. E ele vai.</p>
+      <p id="fala-05" class="clip fala" data-start="15.4" data-duration="0.9" data-track-index="2">Anda sobre a água!</p>
+      <p id="fala-06" class="clip fala" data-start="16.5" data-duration="2.2" data-track-index="2">Mas aí sente o vento. Bate o medo.</p>
+      <p id="fala-07" class="clip fala" data-start="18.9" data-duration="1.7" data-track-index="2">Começa a afundar e grita:</p>
+      <p id="fala-08" class="clip fala" data-start="20.7" data-duration="1.1" data-track-index="2">Senhor, me salva!</p>
+      <p id="fala-09" class="clip fala" data-start="22.0" data-duration="0.9" data-track-index="2">Repara na ordem.</p>
+      <p id="fala-10" class="clip fala" data-start="23.1" data-duration="3.9" data-track-index="2">Jesus estende a mão e segura Pedro antes de perguntar por que ele duvidou.</p>
+      <p id="fala-11" class="clip fala" data-start="27.2" data-duration="1.6" data-track-index="2">É aí que eu vejo a fé de Pedro.</p>
+      <p id="fala-12" class="clip fala" data-start="28.8" data-duration="2.8" data-track-index="2">Mesmo com medo, ele sabia pra quem gritar.</p>
+      <p id="rascunho" class="clip" data-start="0" data-duration="32.4" data-track-index="3">RASCUNHO · arte provisória</p>
+      <p id="referencia" class="clip" data-start="29" data-duration="3.4" data-track-index="3">Mt 14,22–33</p>
+      <audio id="voz" src="assets/som/voz.wav" data-start="0" data-duration="31.42" data-volume="1" data-track-index="4"></audio>
+      <audio id="fundo" src="assets/som/fundo.wav" data-start="0" data-duration="32.4" data-volume="1" data-track-index="5"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#cena-01", { scale: 1.0 }, { scale: 1.12, duration: 4.4, ease: "none" }, 0.0);
+      tl.fromTo("#cena-02", { scale: 1.12 }, { scale: 1.0, duration: 4.6, ease: "none" }, 4.4);
+      tl.fromTo("#cena-03", { scale: 1.0 }, { scale: 1.12, duration: 6.3, ease: "none" }, 9.0);
+      tl.fromTo("#cena-04", { scale: 1.12 }, { scale: 1.0, duration: 1.1, ease: "none" }, 15.3);
+      tl.fromTo("#cena-05", { scale: 1.0 }, { scale: 1.12, duration: 4.3, ease: "none" }, 16.4);
+      tl.fromTo("#cena-06", { scale: 1.12 }, { scale: 1.0, duration: 1.2, ease: "none" }, 20.7);
+      tl.fromTo("#cena-07", { scale: 1.0 }, { scale: 1.12, duration: 5.1, ease: "none" }, 21.9);
+      tl.fromTo("#cena-08", { scale: 1.12 }, { scale: 1.0, duration: 5.4, ease: "none" }, 27.0);
+      tl.fromTo("#fala-00", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 0.0);
+      tl.fromTo("#fala-01", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 4.6);
+      tl.fromTo("#fala-02", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 6.6);
+      tl.fromTo("#fala-03", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 9.1);
+      tl.fromTo("#fala-04", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 12.5);
+      tl.fromTo("#fala-05", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 15.4);
+      tl.fromTo("#fala-06", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 16.5);
+      tl.fromTo("#fala-07", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 18.9);
+      tl.fromTo("#fala-08", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 20.7);
+      tl.fromTo("#fala-09", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 22.0);
+      tl.fromTo("#fala-10", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 23.1);
+      tl.fromTo("#fala-11", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 27.2);
+      tl.fromTo("#fala-12", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.12, ease: "power2.out" }, 28.8);
+      tl.fromTo("#referencia", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 29);
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

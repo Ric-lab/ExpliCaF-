@@ -15,10 +15,16 @@ e estrutura do MP4 conferida por MediaInfo. Na frente de [Pedro](editorial/pedro
   a janela expressiva `35–45 s` de `referencia-E` (`F0 IQR = 36,8 Hz`,
   Whisper 100% limpo), **sem Praat PSOLA nem gate STFT** para eliminar timbre
   robótico ([registro completo](handoffs/2026-12-17-piloto-pedro.md)).
-- **Aguarda o responsável**: assistir e ouvir `Explicafe-Pedro-v2.html` em
-  canal privado, confirmar se a voz natural e a estética fotorrealista
-  atendem ao padrão de Noé; em seguida, gerar nova tomada limpa de
-  [Noé v2](editorial/noe-leitura.md) com o mesmo método. Consultar o
+- **Edição conjunta**: o vídeo do Pedro também tem composição editável em
+  [composicoes/pedro](../composicoes/pedro/index.html) ([skill HyperFrames](skills/hyperframes.md),
+  [decisão 005](decisions/005-hyperframes-e-player.md)), ainda com pranchas
+  provisórias por código — próximo passo de integração: levar as pranchas
+  fotorrealistas 35mm do Antigravity e `take_N1.wav` para a composição via
+  novo acervo cifrado.
+- **Aguarda o responsável**: parecer sobre `Explicafe-Pedro-v2.html` (voz
+  natural sem PSOLA e fotorrealismo 35mm alinhado a Noé) e rascunho G; em
+  seguida, gerar nova tomada limpa de [Noé v2](editorial/noe-leitura.md) com
+  a janela `35–45 s`. Entregas sempre em player HTML. Consultar o
   [piloto privado](handoffs/2026-12-17-piloto.md) e o
   [guia de produção](skills/piloto-curto.md).
 

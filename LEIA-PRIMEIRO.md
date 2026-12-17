@@ -2,7 +2,7 @@
 
 Os três podem assumir qualquer etapa. Antes de editar, siga o [protocolo](docs/skills/00-sempre.md), confira o [ponto de retomada](docs/HANDOFF.md) e as [tarefas](docs/todo.json). Confira os PRs abertos para evitar trabalho duplicado. A base do piloto é `trabalho/piloto-curto`.
 
-Para continuar EF-008, leia o [guia](docs/skills/piloto-curto.md). Compare os roteiros de Pedro e Noé. Preserve a arte do último piloto de Noé, nunca dê rosto a Deus e faça a pergunta inicial conduzir a uma resposta clara. Mantenha o timbre da referência E, com nuances naturais.
+Para continuar EF-008, leia o [guia](docs/skills/piloto-curto.md) e a [skill HyperFrames](docs/skills/hyperframes.md). O vídeo do Pedro é editado em conjunto em `composicoes/pedro`. Entregue ao responsável sempre um player HTML aberto no painel, sem pedir que ele baixe ou opere nada. Compare os roteiros de Pedro e Noé. Preserve a arte do último piloto de Noé, nunca dê rosto a Deus e faça a pergunta inicial conduzir a uma resposta clara. Mantenha o timbre da referência E, com nuances naturais.
 
 ## Produção local
 

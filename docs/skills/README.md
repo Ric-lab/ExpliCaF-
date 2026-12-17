@@ -14,3 +14,5 @@ Acrescente skills quando houver instruções reutilizáveis de uma nova área.
 - [Humor](humor.md) orienta analogias, memes e tom.
 - [Continuidade narrativa](continuidade-narrativa.md) conecta episódios e filme.
 - [Revisão editorial](revisao-editorial.md) reúne os critérios de conferência.
+
+- [Piloto curto](piloto-curto.md) orienta abertura, roteiro, narrativa visual, animação, montagem, som e voz.

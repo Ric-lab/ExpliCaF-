@@ -44,15 +44,16 @@
     {
       "id": "EF-007",
       "titulo": "Decidir sobre o piloto da arquitetura audiovisual",
-      "responsavel": null,
-      "status": "a_fazer"
+      "responsavel": "Codex",
+      "status": "concluida",
+      "progresso": "Piloto privado de 30 segundos. Arquitetura definitiva em avaliação."
     },
     {
       "id": "EF-008",
       "titulo": "Executar piloto audiovisual aprovado e validar em duas ferramentas",
-      "responsavel": null,
-      "status": "bloqueada",
-      "bloqueio": "Aguardando aprovação em EF-007."
+      "responsavel": "Codex",
+      "status": "em_andamento",
+      "progresso": "Piloto privado gerado e conferido. Arte de Noé adotada como referência. Testar pergunta, resposta e nuances vocais nos textos de Noé e Pedro. Falta validação em outra ferramenta."
     },
     {
       "id": "EF-009",

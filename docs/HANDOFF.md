@@ -4,7 +4,12 @@ A [identidade editorial](editorial/README.md) está documentada. O
 [mapa inicial](editorial/episodios-iniciais.md) é provisório. O
 [TODO](todo.json) registra as prioridades.
 
-**Próximo passo** · EF-004 e EF-005. Obter a ficha de créditos da edição
+**Próximo passo** · EF-008. Comparar o [exemplo de Pedro](editorial/pedro-leitura.md) com a [nova leitura de Noé](editorial/noe-leitura.md) e a
+continuidade da voz em relação ao [piloto privado](handoffs/2026-12-17-piloto.md).
+Validar a montagem em outra ferramenta com material de demonstração.
+Consultar o [guia de produção](skills/piloto-curto.md).
+
+**Pesquisa paralela** · EF-004 e EF-005. Obter a ficha de créditos da edição
 CNBB e os termos oficiais indicados na [biblioteca](editorial/referencias.md).
 Conferir as [seis fichas](editorial/fichas.md) com a edição e as notas,
 começando por Gn 2,4 e 4,8. Revisar a proposta de dividir EP-02 em
@@ -12,10 +17,8 @@ Gn 3,24 com o responsável antes de mudar o catálogo ou escrever roteiros.
 
 [Registro das fichas](handoffs/2026-12-16-fichas.md)
 
-A [pesquisa audiovisual](producao/README.md) foi concluída. EF-007 aguarda
-a decisão sobre um piloto curto. Antes de implementar, consulte a
-[proposta de decisão](decisions/003-producao-audiovisual.md) e registre a
-aprovação. A pesquisa e o piloto são independentes de EF-004 e EF-005.
+EF-007 autorizou o teste privado. A [arquitetura definitiva](decisions/003-producao-audiovisual.md)
+e a publicação continuam em aberto.
 
 A [central de produção](producao/central.md) está pronta para conferência.
 EF-002 aguarda a configuração administrativa do GitHub Pages. Assim que

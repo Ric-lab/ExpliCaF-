@@ -28,3 +28,16 @@ o sentido próprio de suas narrativas e o compromisso de cobrir todo o cânon.
 - [Biblioteca de referências e condições de uso](referencias.md)
 - [Skills editoriais](../skills/README.md)
 - [Registro da decisão editorial](../decisions/002-identidade-editorial.md)
+
+## Direção artística
+
+**Nunca dar um rosto a Deus.** Aplicar a regra a todas as representações,
+inclusive capas, reflexos e formas sugeridas em nuvens ou luz. Mostrar a
+ação divina por seus efeitos na criação, pelo som e pelas reações humanas.
+
+O piloto de Noé é a referência visual atual. Usar pintura cinematográfica,
+texturas naturais e mudanças de luz que acompanhem a história.
+
+## Estrutura dos episódios
+
+Uma pergunta forte, de preferência com o nome do personagem, conduz a história. O final responde à pergunta e explica o ensinamento a partir de um gesto da cena. Consulte o [guia de roteiro](../skills/roteiros.md).

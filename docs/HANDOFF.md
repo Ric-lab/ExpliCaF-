@@ -7,15 +7,15 @@ A [identidade editorial](editorial/README.md) está documentada. O
 **Próximo passo** · EF-008. Montagem offline da Arca validada em segunda
 ferramenta por Antigravity ([registro](handoffs/2026-12-17-antigravity-validacao.md))
 e estrutura do MP4 conferida por MediaInfo. Na frente de [Pedro](editorial/pedro-leitura.md):
-- Claude Code gerou sete tomadas offline na pasta privada ([registro da voz](handoffs/2026-12-17-pedro-voz.md), acervo-002), recomendando C e G para escuta.
+- Claude Code gerou sete tomadas offline na pasta privada ([registro da voz](handoffs/2026-12-17-pedro-voz.md), acervo-002) e entregou um rascunho com a tomada G ao responsável para parecer sobre voz, ritmo e “afundar”.
 - Antigravity gerou tomada contínua limpa no Whisper (100% das palavras),
   duas pranchas cinematográficas sem rosto divino, nuances vocais no Praat,
   trilha original, MP4 vertical (`720×1280`, 30 s) e player HTML offline
   ([registro do piloto de Pedro](handoffs/2026-12-17-piloto-pedro.md)),
   além da primeira tomada de [Noé v2](editorial/noe-leitura.md) (que pede
   nova tomada completa por possível desvio em “Noé soube esperar”).
-- **Aguarda o responsável**: escutar as tomadas/piloto de Pedro em canal
-  privado, confirmar a voz preferida e aprovar ritmo/arte; em seguida,
+- **Aguarda o responsável**: escutar o rascunho G e o piloto de Pedro em
+  canal privado, confirmar a voz preferida e aprovar ritmo/arte; em seguida,
   refazer a tomada limpa de Noé v2. Consultar o
   [piloto privado](handoffs/2026-12-17-piloto.md) e o
   [guia de produção](skills/piloto-curto.md).

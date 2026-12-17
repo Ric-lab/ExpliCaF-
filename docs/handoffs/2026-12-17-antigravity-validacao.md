@@ -20,8 +20,14 @@ Google Antigravity · `trabalho/piloto-curto` · Base `f09cb3d`.
   FFmpeg 6.1.1 (`libx264`), `fonts-urw-base35` (`P052-Italic.otf`),
   `LiberationSans-Bold.ttf`, `libseccomp2` e ambiente virtual Python 3.12
   (`Pillow`, `numpy`, `scipy`, `praat-parselmouth`, `faster-whisper`).
-- **Síntese offline (binário)** · `qwen3-tts-cli` compilado a partir dos
-  fontes de `scratch/tts/qwen3-tts.cpp` (GGML + CMake Release, 100% sem erros).
+- **Síntese offline (binário e pesos)** · `qwen3-tts-cli` compilado a partir
+  dos fontes de `scratch/tts/qwen3-tts.cpp` (GGML + CMake Release, 100% sem
+  erros). Pesos públicos baixados e verificados por SHA-256 via
+  `continuidade/restaurar.py --baixar` (Qwen3-TTS 0.6B/1.7B Base GGUF,
+  `faster-whisper-small` e Chatterbox ONNX). Validação
+  `continuidade/produzir.py --teste` aprovada sob `seccomp`
+  (`Referência e piloto acessíveis. Rede bloqueada.`, referência E `52,95 s`
+  e piloto `30,00 s`).
 - **Remontagem `--arca` offline** · Executada via `continuidade/produzir.py --arca`
   sob bloqueio de rede `seccomp` (`guard.py`). Saída auditada com `ffprobe`:
   - Vídeo: H.264, 720 × 1280, 30 fps, 900 quadros, 30,000 s exatos
@@ -57,10 +63,10 @@ Google Antigravity · `trabalho/piloto-curto` · Base `f09cb3d`.
 
 ## Próximo passo
 
-1. Concluir a validação de `produzir.py --teste` e gerar novas tomadas
-   vocais offline (referência E, Qwen3-TTS 1.7B Q8, com nuances naturais)
-   para os textos revisados de [Pedro](../editorial/pedro-leitura.md) e
-   [Noé](../editorial/noe-leitura.md).
+1. Gerar novas tomadas vocais offline (referência E, Qwen3-TTS 1.7B Q8, com
+   nuances naturais) para os textos revisados de [Pedro](../editorial/pedro-leitura.md)
+   e [Noé](../editorial/noe-leitura.md), com transcrição offline via Whisper
+   para conferir dicção.
 2. Gerar artes cinematográficas no estilo de Noé para o teste editorial de
    Pedro (mão estendida e reação de Pedro, sem dar rosto a Deus) em pasta
    privada separada, montar o MP4 vertical + player HTML offline e submeter

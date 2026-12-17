@@ -40,9 +40,9 @@ EF-007 autorizou o teste privado. A [arquitetura definitiva](decisions/003-produ
 e a publicação continuam em aberto.
 
 A [central de produção](producao/central.md) está pronta para conferência.
-EF-002 aguarda a configuração administrativa do GitHub Pages. Assim que
-a fonte estiver configurada, reexecute o deploy de `preview` e valide o
-endereço fixo com os passos da central.
+EF-002 concluída: a prévia está em https://ric-lab.github.io/ExpliCaF-/ e a sala
+de exibição em https://ric-lab.github.io/ExpliCaF-/sala/. Vídeos novos entram
+em `preview/sala` e chegam ao site por PR para `preview`.
 
 [Registro da entrega editorial](handoffs/2026-11-24-identidade-editorial.md)
 

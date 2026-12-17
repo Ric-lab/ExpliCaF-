@@ -53,7 +53,7 @@
       "titulo": "Executar piloto audiovisual aprovado e validar em duas ferramentas",
       "responsavel": "Antigravity",
       "status": "em_andamento",
-      "progresso": "Arca validada offline no Antigravity e MediaInfo. Claude Code gerou 7 tomadas de Pedro (acervo-002) e a composição editável composicoes/pedro (HyperFrames). Antigravity gerou o piloto privado Pedro v2 (Revisão 3, 36 s, 1080 quadros, player HTML offline) com fotorrealismo 35mm alinhado a Noé (sem rosto divino) e voz contínua natural (janela 35–45 s de referencia-E, sem Praat PSOLA/STFT, Whisper 100%). Próximo: levar as pranchas fotorrealistas e take_N1.wav para a composição/novo acervo e colher parecer do responsável.",
+      "progresso": "Arca e Pedro 60 s (fotorrealismo 35mm, 16 cenas sem rosto divino) publicados na Sala de Exibição com seletor de 3 vozes no timbre grave real (Voz A conversa 124 Hz, Voz B Ref E 110 Hz, Voz C EQ quente; sem PSOLA/STFT). Aguarda escolha da voz pelo responsável para seguir para Noé v2 e integração final.",
       "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/2"
     },
     {

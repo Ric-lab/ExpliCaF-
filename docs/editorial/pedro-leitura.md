@@ -25,7 +25,7 @@ Repara na ordem. Jesus estende a mão e segura Pedro antes de perguntar por que 
 
 **Tom próximo, resposta à pergunta**
 
-É aí que eu vejo a fé de Pedro. Mesmo com medo, ele sabia pra quem gritar.
+O sentido da passagem é a demonstração da fé de Pedro: uma fé que questiona, mas confia; uma fé que oscila, mas persevera, ainda que afundando, pois reconhece que a mão de Deus é a única e verdadeira opção para ser salvo.
 
 ## Nota editorial
 
@@ -37,9 +37,8 @@ Repara na ordem. Jesus estende a mão e segura Pedro antes de perguntar por que 
   Jesus como Filho de Deus, desfecho que fundamenta em quem Pedro deposita
   a confiança e pode entrar no texto de tela do último plano. As falas são
   paráfrases, sem citar tradução.
-- **Reflexão do narrador** · A conclusão (“É aí que eu vejo a fé de Pedro.
-  Mesmo com medo, ele sabia pra quem gritar.”) é aplicação pessoal do
-  narrador, identificada como tal na fala.
+- **Sentido e aplicação** · O fecho sintetiza o sentido da passagem de forma
+  impessoal (sem primeira pessoa “eu”, conforme diretriz permanente).
 - **Direção visual (ilustração)** · Seguir a [direção artística](README.md):
   pintura cinematográfica no estilo do piloto de Noé, sem nunca dar rosto a
   Deus. Enquadrar a mão estendida que segura Pedro, com o rosto e a reação

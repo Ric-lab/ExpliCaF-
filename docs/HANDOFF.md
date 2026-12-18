@@ -8,16 +8,16 @@ A [identidade editorial](editorial/README.md) está documentada. O
 ferramenta por Antigravity ([registro](handoffs/2026-12-17-antigravity-validacao.md))
 e estrutura do MP4 conferida por MediaInfo. Na frente de [Pedro](editorial/pedro-leitura.md):
 - Claude Code gerou sete tomadas offline na pasta privada ([registro da voz](handoffs/2026-12-17-pedro-voz.md), acervo-002) e entregou um rascunho com a tomada G ao responsável para parecer sobre voz, ritmo e “afundar”.
-- Antigravity gerou o **vídeo de 60 s de Pedro** ([roteiro 60 s](editorial/pedro-60s.md),
-  16 cenas **fotorrealistas 35mm** alinhadas a Noé, sem rosto divino) com
-  **3 opções de áudio no timbre grave real** (sem Praat PSOLA nem gate STFT):
-  **Voz A** (`conversa.m4a`, `123,7 Hz`, `IQR 32,6 Hz`, 100% limpa no Whisper),
-  **Voz B** (`referencia-E` oficial da Arca, `110,0 Hz`) e **Voz C** (Voz A
-  com EQ quente de rádio). Publicado na **Sala de Exibição**
-  (`https://ric-lab.github.io/ExpliCaF-/sala/`) com seletor instantâneo de
-  faixa mantendo o ponto do vídeo. O responsável informou que eventualmente
-  vai querer aparecer em vídeo (não precisa ser já), então abertura e fecho
-  foram planejados de forma modular.
+- Antigravity testou clonagem offline (Qwen3-TTS, F5-TTS pt-BR, OmniVoice
+  pt-BR e Chatterbox V3 pt-BR); após avaliação do responsável, o projeto
+  passou a avaliar **vozes nativas pt-BR** sem clonagem via **Kokoro v1.0
+  ONNX** (Apache 2.0, offline, alinhado à ADR 003). Publicado na **Sala de
+  Exibição** (`https://ric-lab.github.io/ExpliCaF-/sala/`) o vídeo completo
+  de Pedro ([roteiro 60 s](editorial/pedro-60s.md), 1:10, 16 cenas
+  **fotorrealistas 35mm** sem rosto divino e **novo fecho impessoal sem
+  primeira pessoa “eu”**) com seletor instantâneo entre `pm_alex`, `pm_santa`
+  e `pf_dora`. O responsável informou que eventualmente vai querer aparecer
+  em vídeo (não precisa ser já).
 - **Edição conjunta**: o vídeo do Pedro também tem composição editável em
   [composicoes/pedro](../composicoes/pedro/index.html) ([skill HyperFrames](skills/hyperframes.md),
   [decisão 005](decisions/005-hyperframes-e-player.md)), ainda com pranchas

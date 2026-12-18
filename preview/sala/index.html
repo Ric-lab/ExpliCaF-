@@ -34,27 +34,15 @@ footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-s
 </header>
 <main>
 <article>
-<video controls playsinline preload="metadata" poster="pedro-60s.jpg" src="pedro-chatterbox-v3-teste.mp4"></video>
-<h2>Teste de voz · Chatterbox V3 pt-BR (20 s)</h2>
-<p>Fine-tune oficial dedicado ao português do Brasil (ResembleAI/Chatterbox-Multilingual-pt-br, MIT, offline, exaggeration 0,55) lendo o novo fecho.</p>
-<span class="tag">Chatterbox V3 pt-BR · Fluidez e emoção</span>
-</article>
-<article>
-<video controls playsinline preload="metadata" poster="pedro-60s.jpg" src="pedro-omnivoice-teste.mp4"></video>
-<h2>Teste de voz · OmniVoice pt-BR (19 s)</h2>
-<p>Novo motor de 2026 com fine-tune brasileiro (edwixx/omnivoice-brpt-v15, offline, sem PSOLA) lendo o novo fecho sem primeira pessoa.</p>
-<span class="tag">OmniVoice pt-BR · Avalie timbre e emoção</span>
-</article>
-<article>
-<video id="vid-pedro-60s" controls playsinline preload="metadata" poster="pedro-60s.jpg" src="pedro-60s-voz-a.mp4"></video>
-<h2>Pedro e a confiança · 60 s</h2>
-<p id="desc-pedro-60s">Mateus 14,22–33 · 1:00 · 16 cenas fotorrealistas 35mm. Troque a voz abaixo sem perder o ponto:</p>
-<div class="opcoes" role="group" aria-label="Opções de áudio do Pedro 60s">
-<button type="button" aria-pressed="true" data-src="pedro-60s-voz-a.mp4" data-info="Voz A · Conversa natural (124 Hz, 100% limpa no Whisper, sem PSOLA).">Voz A · Conversa</button>
-<button type="button" aria-pressed="false" data-src="pedro-60s-voz-b.mp4" data-info="Voz B · Referência E grave da Arca (110 Hz, masterização limpa sem PSOLA).">Voz B · Ref E grave</button>
-<button type="button" aria-pressed="false" data-src="pedro-60s-voz-c.mp4" data-info="Voz C · Conversa encorpada (EQ quente de rádio + trilha mais presente).">Voz C · EQ quente</button>
+<video id="vid-pedro-kokoro" controls playsinline preload="metadata" poster="pedro-60s.jpg" src="pedro-kokoro-alex.mp4"></video>
+<h2>Pedro e a confiança · Voz nativa pt-BR</h2>
+<p id="desc-pedro-kokoro">Mateus 14,22–33 · 1:10 · fotorrealismo 35mm, novo fecho sem primeira pessoa, Kokoro ONNX (Apache 2.0, offline). Troque a voz sem perder o ponto:</p>
+<div class="opcoes" role="group" aria-label="Vozes nativas pt-BR do Kokoro">
+<button type="button" aria-pressed="true" data-src="pedro-kokoro-alex.mp4" data-info="Alex (pm_alex) · voz masculina nativa pt-BR, ritmo dinâmico (Kokoro Apache 2.0).">Alex (masc.)</button>
+<button type="button" aria-pressed="false" data-src="pedro-kokoro-santa.mp4" data-info="Santa (pm_santa) · voz masculina grave/calorosa de contador de histórias (Kokoro Apache 2.0).">Santa (grave)</button>
+<button type="button" aria-pressed="false" data-src="pedro-kokoro-dora.mp4" data-info="Dora (pf_dora) · voz feminina clara e expressiva pt-BR (Kokoro Apache 2.0).">Dora (fem.)</button>
 </div>
-<span class="tag">60 s · Compare 3 vozes</span>
+<span class="tag">Vozes nativas pt-BR · Escolha a oficial</span>
 </article>
 <article>
 <video controls playsinline preload="metadata" poster="arca.jpg" src="arca.mp4"></video>
@@ -63,15 +51,15 @@ footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-s
 <span class="tag">Referência de arte</span>
 </article>
 <article>
-<video controls playsinline preload="metadata" poster="pedro-v2.jpg" src="pedro-v2.mp4"></video>
-<h2>Pedro e a confiança (v2 · 36 s)</h2>
-<p>Mateus 14,22–33 · 0:36 · fotorrealismo 35mm, teste anterior.</p>
-<span class="tag">Anterior: 36 s</span>
+<video id="vid-pedro-60s" controls playsinline preload="metadata" poster="pedro-60s.jpg" src="pedro-60s-voz-a.mp4"></video>
+<h2>Pedro · 60 s (clone anterior)</h2>
+<p>Versão anterior com clonagem Qwen3-TTS, mantida apenas para comparação.</p>
+<span class="tag">Anterior: clonagem</span>
 </article>
 </main>
-<footer>Troque entre Voz A, B e C no vídeo de 60 s para comparar qual timbre e ritmo soam mais naturais.</footer>
+<footer>Compare as 3 vozes nativas pt-BR (Alex, Santa e Dora) no primeiro card para escolher a voz oficial do Explicafé.</footer>
 <script>
-const v=document.getElementById('vid-pedro-60s'),d=document.getElementById('desc-pedro-60s'),bs=[...document.querySelectorAll('.opcoes button')];
+const v=document.getElementById('vid-pedro-kokoro'),d=document.getElementById('desc-pedro-kokoro'),bs=[...document.querySelectorAll('.opcoes button')];
 bs.forEach(b=>b.onclick=()=>{
   if(b.getAttribute('aria-pressed')==='true')return;
   const t=v.currentTime||0,playing=!v.paused;

@@ -53,7 +53,7 @@
       "titulo": "Executar piloto audiovisual aprovado e validar em duas ferramentas",
       "responsavel": "Antigravity",
       "status": "em_andamento",
-      "progresso": "Arca e Pedro 60 s (fotorrealismo 35mm, 16 cenas sem rosto divino) publicados na Sala de Exibição com seletor de 3 vozes no timbre grave real (Voz A conversa 124 Hz, Voz B Ref E 110 Hz, Voz C EQ quente; sem PSOLA/STFT). Aguarda escolha da voz pelo responsável para seguir para Noé v2 e integração final.",
+      "progresso": "Pedro completo (1:10, fotorrealismo 35mm sem rosto divino, novo fecho impessoal sem 'eu') publicado na Sala de Exibição com seletor de 3 vozes nativas pt-BR no Kokoro ONNX (pm_alex, pm_santa, pf_dora; Apache 2.0, offline). Aguarda escolha da voz oficial pelo responsável.",
       "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/2"
     },
     {

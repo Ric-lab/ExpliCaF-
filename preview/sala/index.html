@@ -34,15 +34,15 @@ footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-s
 </header>
 <main>
 <article>
-<video id="vid-pedro-kokoro" controls playsinline preload="metadata" poster="pedro-60s.jpg" src="pedro-kokoro-alex.mp4"></video>
-<h2>Pedro e a confiança · Voz nativa pt-BR</h2>
-<p id="desc-pedro-kokoro">Mateus 14,22–33 · 1:10 · fotorrealismo 35mm, novo fecho sem primeira pessoa, Kokoro ONNX (Apache 2.0, offline). Troque a voz sem perder o ponto:</p>
-<div class="opcoes" role="group" aria-label="Vozes nativas pt-BR do Kokoro">
-<button type="button" aria-pressed="true" data-src="pedro-kokoro-alex.mp4" data-info="Alex (pm_alex) · voz masculina nativa pt-BR, ritmo dinâmico (Kokoro Apache 2.0).">Alex (masc.)</button>
-<button type="button" aria-pressed="false" data-src="pedro-kokoro-santa.mp4" data-info="Santa (pm_santa) · voz masculina grave/calorosa de contador de histórias (Kokoro Apache 2.0).">Santa (grave)</button>
-<button type="button" aria-pressed="false" data-src="pedro-kokoro-dora.mp4" data-info="Dora (pf_dora) · voz feminina clara e expressiva pt-BR (Kokoro Apache 2.0).">Dora (fem.)</button>
+<video id="vid-pedro-edge" controls playsinline preload="metadata" poster="pedro-60s.jpg" src="pedro-edge-antonio.mp4"></video>
+<h2>Pedro e a confiança · Narração atuada pt-BR</h2>
+<p id="desc-pedro-edge">Mateus 14,22–33 · fotorrealismo 35mm, novo fecho sem primeira pessoa, pausas dramáticas e variação de ritmo frase a frase (Microsoft Edge Neural, 100% grátis). Troque a voz:</p>
+<div class="opcoes" role="group" aria-label="Vozes neurais pt-BR com interpretação">
+<button type="button" aria-pressed="true" data-src="pedro-edge-antonio.mp4" data-info="Antônio (pt-BR-AntonioNeural) · voz masculina grave/envolvente, ritmo dramático com pausas.">Antônio (masc.)</button>
+<button type="button" aria-pressed="false" data-src="pedro-edge-thalita.mp4" data-info="Thalita (pt-BR-ThalitaMultilingualNeural) · motor neural multilíngue v2, entonação natural e fluida.">Thalita (v2 fem.)</button>
+<button type="button" aria-pressed="false" data-src="pedro-edge-francisca.mp4" data-info="Francisca (pt-BR-FranciscaNeural) · voz feminina acolhedora e expressiva em pt-BR.">Francisca (fem.)</button>
 </div>
-<span class="tag">Vozes nativas pt-BR · Escolha a oficial</span>
+<span class="tag">Edge Neural pt-BR · Sem API / 100% grátis</span>
 </article>
 <article>
 <video controls playsinline preload="metadata" poster="arca.jpg" src="arca.mp4"></video>
@@ -57,16 +57,16 @@ footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-s
 <span class="tag">Anterior: clonagem</span>
 </article>
 </main>
-<footer>Compare as 3 vozes nativas pt-BR (Alex, Santa e Dora) no primeiro card para escolher a voz oficial do Explicafé.</footer>
+<footer>Compare as 3 vozes neurais pt-BR (Antônio, Thalita v2 e Francisca) no primeiro card.</footer>
 <script>
-const v=document.getElementById('vid-pedro-kokoro'),d=document.getElementById('desc-pedro-kokoro'),bs=[...document.querySelectorAll('.opcoes button')];
+const v=document.getElementById('vid-pedro-edge'),d=document.getElementById('desc-pedro-edge'),bs=[...document.querySelectorAll('.opcoes button')];
 bs.forEach(b=>b.onclick=()=>{
   if(b.getAttribute('aria-pressed')==='true')return;
-  const t=v.currentTime||0,playing=!v.paused;
+  const ratio=(v.duration>0)?(v.currentTime/v.duration):0,playing=!v.paused;
   bs.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
   d.textContent=b.dataset.info;
   v.src=b.dataset.src;
-  v.addEventListener('loadedmetadata',()=>{try{v.currentTime=Math.min(t,v.duration||t)}catch{}if(playing)v.play().catch(()=>{})},{once:true});
+  v.addEventListener('loadedmetadata',()=>{try{v.currentTime=ratio*(v.duration||0)}catch{}if(playing)v.play().catch(()=>{})},{once:true});
   v.load();
 });
 </script>

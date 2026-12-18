@@ -34,10 +34,14 @@ footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-s
 </header>
 <main>
 <article>
-<video controls playsinline preload="metadata" poster="pedro-60s.jpg" src="pedro-gemini-fenrir.mp4"></video>
-<h2>Pedro e a confiança · Voz oficial (Fenrir)</h2>
-<p>Mateus 14,22–33 · 1:38 · fotorrealismo 35mm, novo fecho impessoal sem primeira pessoa, atuação cena a cena na voz oficial <strong>Fenrir</strong> (Gemini 3.8 Flash TTS · Vertex AI).</p>
-<span class="tag">Oficial · Voz Fenrir</span>
+<video id="vid-pedro-oficial" controls playsinline preload="metadata" poster="peregrino.jpg" src="pedro-peregrino-fenrir.mp4"></video>
+<h2>Pedro e a confiança · O Peregrino + Fenrir</h2>
+<p id="desc-pedro-oficial">Mateus 14,22–33 · 1:38 · O Peregrino apresentando com lip-sync stop-motion na voz oficial <strong>Fenrir</strong> (gancho tela cheia, tela dividida 62/38 em “Repara na ordem” e fecho tela cheia) + 16 cenas 35mm:</p>
+<div class="opcoes" role="group" aria-label="Formato do vídeo oficial de Pedro">
+<button type="button" aria-pressed="true" data-src="pedro-peregrino-fenrir.mp4" data-info="Com O Peregrino (híbrido) · gancho tela cheia, tela dividida 62/38 em “Repara na ordem” e fecho tela cheia, lip-sync na voz Fenrir.">Com O Peregrino (híbrido)</button>
+<button type="button" aria-pressed="false" data-src="pedro-gemini-fenrir.mp4" data-info="Só cenas 35mm · fotorrealismo 35mm em tela cheia do início ao fim na voz oficial Fenrir.">Só cenas 35mm</button>
+</div>
+<span class="tag">Oficial · O Peregrino + Fenrir</span>
 </article>
 <article>
 <img src="peregrino.jpg" alt="O Peregrino — mascote oficial do Explicafé" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px">
@@ -52,6 +56,18 @@ footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-s
 <span class="tag">Referência de arte</span>
 </article>
 </main>
-<footer>Voz oficial definida: Fenrir (Gemini 3.8 Flash TTS). Personagem principal: O Peregrino.</footer>
+<footer>Voz oficial: Fenrir (Gemini 3.8 Flash TTS). Personagem principal: O Peregrino.</footer>
+<script>
+const v=document.getElementById('vid-pedro-oficial'),d=document.getElementById('desc-pedro-oficial'),bs=[...document.querySelectorAll('.opcoes button')];
+bs.forEach(b=>b.onclick=()=>{
+  if(b.getAttribute('aria-pressed')==='true')return;
+  const t=v.currentTime||0,playing=!v.paused;
+  bs.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  d.textContent=b.dataset.info;
+  v.src=b.dataset.src;
+  v.addEventListener('loadedmetadata',()=>{try{v.currentTime=Math.min(t,v.duration||t)}catch{}if(playing)v.play().catch(()=>{})},{once:true});
+  v.load();
+});
+</script>
 </body>
 </html>

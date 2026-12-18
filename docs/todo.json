@@ -9,9 +9,9 @@
     {
       "id": "EF-002",
       "titulo": "Ativar GitHub Pages e confirmar a primeira publicação da prévia",
-      "responsavel": null,
-      "status": "bloqueada",
-      "bloqueio": "Aguardando configuração administrativa do GitHub Pages."
+      "responsavel": "Claude Code",
+      "status": "concluida",
+      "progresso": "Pages ativado com fonte GitHub Actions e ambiente github-pages liberado para preview (17/12). Deploy do commit 82a99cb concluído em https://ric-lab.github.io/ExpliCaF-/, com a sala em /sala/."
     },
     {
       "id": "EF-003",
@@ -44,15 +44,17 @@
     {
       "id": "EF-007",
       "titulo": "Decidir sobre o piloto da arquitetura audiovisual",
-      "responsavel": null,
-      "status": "a_fazer"
+      "responsavel": "Codex",
+      "status": "concluida",
+      "progresso": "Piloto privado de 30 segundos. Arquitetura definitiva em avaliação."
     },
     {
       "id": "EF-008",
       "titulo": "Executar piloto audiovisual aprovado e validar em duas ferramentas",
-      "responsavel": null,
-      "status": "bloqueada",
-      "bloqueio": "Aguardando aprovação em EF-007."
+      "responsavel": "Antigravity",
+      "status": "em_andamento",
+      "progresso": "Voz oficial definida: Fenrir (Gemini 3.8 Flash TTS via Vertex AI, projeto explicafe, orçamento R$ 30/mês). Personagem principal definido: O Peregrino (preview/sala/peregrino.jpg). Pedro 35mm oficial publicado na Sala de Exibição (pedro-gemini-fenrir.mp4). Próximo passo: animar/integrar O Peregrino com lip-sync e produzir Noé v2.",
+      "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/2"
     },
     {
       "id": "EF-009",

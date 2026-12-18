@@ -14,3 +14,6 @@
    exige decisão. Encaminhe divergências editoriais relevantes ao
    responsável pelo projeto. A aprovação de publicação segue o
    [protocolo obrigatório](00-sempre.md).
+
+Confira cada plano e a capa à luz da [direção artística](../editorial/README.md).
+Nunca dar um rosto a Deus. Revisar inclusive reflexos e silhuetas.

@@ -1,0 +1,10 @@
+{
+  "name": "explicafe-pedro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "npx --yes hyperframes@0.10.46 check",
+    "snapshot": "npx --yes hyperframes@0.10.46 snapshot --at 2,10,21.2,25,30",
+    "render": "npx --yes hyperframes@0.10.46 render -o renders/Explicafe-Pedro.mp4"
+  }
+}

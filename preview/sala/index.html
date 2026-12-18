@@ -34,15 +34,15 @@ footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-s
 </header>
 <main>
 <article>
-<video id="vid-pedro-edge" controls playsinline preload="metadata" poster="pedro-60s.jpg" src="pedro-edge-antonio.mp4"></video>
-<h2>Pedro e a confiança · Narração atuada pt-BR</h2>
-<p id="desc-pedro-edge">Mateus 14,22–33 · fotorrealismo 35mm, novo fecho sem primeira pessoa, pausas dramáticas e variação de ritmo frase a frase (Microsoft Edge Neural, 100% grátis). Troque a voz:</p>
-<div class="opcoes" role="group" aria-label="Vozes neurais pt-BR com interpretação">
-<button type="button" aria-pressed="true" data-src="pedro-edge-antonio.mp4" data-info="Antônio (pt-BR-AntonioNeural) · voz masculina grave/envolvente, ritmo dramático com pausas.">Antônio (masc.)</button>
-<button type="button" aria-pressed="false" data-src="pedro-edge-thalita.mp4" data-info="Thalita (pt-BR-ThalitaMultilingualNeural) · motor neural multilíngue v2, entonação natural e fluida.">Thalita (v2 fem.)</button>
-<button type="button" aria-pressed="false" data-src="pedro-edge-francisca.mp4" data-info="Francisca (pt-BR-FranciscaNeural) · voz feminina acolhedora e expressiva em pt-BR.">Francisca (fem.)</button>
+<video id="vid-pedro-gemini" controls playsinline preload="metadata" poster="pedro-60s.jpg" src="pedro-gemini-charon.mp4"></video>
+<h2>Pedro e a confiança · Gemini 3.8 Flash TTS</h2>
+<p id="desc-pedro-gemini">Mateus 14,22–33 · fotorrealismo 35mm, novo fecho sem primeira pessoa, direção de atuação cena a cena no Gemini 3.8 Flash TTS (Vertex AI). Troque a voz:</p>
+<div class="opcoes" role="group" aria-label="Vozes atuadas do Gemini 3.8 Flash TTS">
+<button type="button" aria-pressed="true" data-src="pedro-gemini-charon.mp4" data-info="Charon · voz masculina grave, cinematográfica e acolhedora (Gemini 3.8 Flash TTS).">Charon (grave)</button>
+<button type="button" aria-pressed="false" data-src="pedro-gemini-orus.mp4" data-info="Orus · voz masculina firme, expressiva e envolvente para storytelling (Gemini 3.8 Flash TTS).">Orus (firme)</button>
+<button type="button" aria-pressed="false" data-src="pedro-gemini-fenrir.mp4" data-info="Fenrir · voz masculina calorosa, intensa e dramática (Gemini 3.8 Flash TTS).">Fenrir (dramática)</button>
 </div>
-<span class="tag">Edge Neural pt-BR · Sem API / 100% grátis</span>
+<span class="tag">Gemini 3.8 Flash TTS · Atuação cena a cena</span>
 </article>
 <article>
 <video controls playsinline preload="metadata" poster="arca.jpg" src="arca.mp4"></video>
@@ -57,9 +57,9 @@ footer{max-width:1240px;margin:0 auto;padding:8px 16px 40px;color:#8fa6b0;font-s
 <span class="tag">Anterior: clonagem</span>
 </article>
 </main>
-<footer>Compare as 3 vozes neurais pt-BR (Antônio, Thalita v2 e Francisca) no primeiro card.</footer>
+<footer>Compare as 3 vozes atuadas do Gemini 3.8 Flash TTS (Charon, Orus e Fenrir) no primeiro card.</footer>
 <script>
-const v=document.getElementById('vid-pedro-edge'),d=document.getElementById('desc-pedro-edge'),bs=[...document.querySelectorAll('.opcoes button')];
+const v=document.getElementById('vid-pedro-gemini'),d=document.getElementById('desc-pedro-gemini'),bs=[...document.querySelectorAll('.opcoes button')];
 bs.forEach(b=>b.onclick=()=>{
   if(b.getAttribute('aria-pressed')==='true')return;
   const ratio=(v.duration>0)?(v.currentTime/v.duration):0,playing=!v.paused;

@@ -12,3 +12,4 @@ Cada arquivo registra uma passagem de trabalho. Comece pelo
 - [17/12/2026 · Voz de Pedro](2026-12-17-pedro-voz.md)
 - [17/12/2026 · Validação no Antigravity](2026-12-17-antigravity-validacao.md)
 - [17/12/2026 · Piloto privado de Pedro](2026-12-17-piloto-pedro.md)
+- [18/12/2026 · Voz oficial (Fenrir) e O Peregrino](2026-12-18-voz-fenrir-e-peregrino.md)

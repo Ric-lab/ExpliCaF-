@@ -53,7 +53,7 @@
       "titulo": "Executar piloto audiovisual aprovado e validar em duas ferramentas",
       "responsavel": "Antigravity",
       "status": "em_andamento",
-      "progresso": "Pedro completo (1:10, fotorrealismo 35mm sem rosto divino, novo fecho impessoal sem 'eu') publicado na Sala de Exibição com seletor de 3 vozes nativas pt-BR no Kokoro ONNX (pm_alex, pm_santa, pf_dora; Apache 2.0, offline). Aguarda escolha da voz oficial pelo responsável.",
+      "progresso": "Voz oficial definida: Fenrir (Gemini 3.8 Flash TTS via Vertex AI, projeto explicafe, orçamento R$ 30/mês). Personagem principal definido: O Peregrino (preview/sala/peregrino.jpg). Pedro 35mm oficial publicado na Sala de Exibição (pedro-gemini-fenrir.mp4). Próximo passo: animar/integrar O Peregrino com lip-sync e produzir Noé v2.",
       "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/2"
     },
     {

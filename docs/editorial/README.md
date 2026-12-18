@@ -42,6 +42,15 @@ cinematográfico 35mm** (mesma fotografia, lentes, texturas de pele/água/madeir
 e iluminação das pranchas originais de Noé; evitar aparência de pintura a óleo
 ou ilustração) com mudanças de luz que acompanhem a história.
 
+## Voz oficial e personagem principal
+
+- **Voz oficial:** **`Fenrir`** no **Gemini 3.8 Flash TTS** (Vertex AI), com
+  direção de atuação cena a cena (`speech_metadata.style` e pausas dramáticas),
+  mantendo a narração sempre impessoal (sem primeira pessoa).
+- **Personagem principal (ícone do canal):** **O Peregrino** — contador de
+  histórias em estética tátil stop-motion/35mm (túnica de linho creme, manto
+  terracota, caneca de café e pergaminho), interpretado pela voz **Fenrir**.
+
 ## Estrutura dos episódios
 
 Uma pergunta forte, de preferência com o nome do personagem, conduz a história. O final responde à pergunta e explica o ensinamento a partir de um gesto da cena. Consulte o [guia de roteiro](../skills/roteiros.md).

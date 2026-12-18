@@ -4,30 +4,26 @@ A [identidade editorial](editorial/README.md) está documentada. O
 [mapa inicial](editorial/episodios-iniciais.md) é provisório. O
 [TODO](todo.json) registra as prioridades.
 
-**Próximo passo** · EF-008. Montagem offline da Arca validada em segunda
-ferramenta por Antigravity ([registro](handoffs/2026-12-17-antigravity-validacao.md))
-e estrutura do MP4 conferida por MediaInfo. Na frente de [Pedro](editorial/pedro-leitura.md):
-- Claude Code gerou sete tomadas offline na pasta privada ([registro da voz](handoffs/2026-12-17-pedro-voz.md), acervo-002) e entregou um rascunho com a tomada G ao responsável para parecer sobre voz, ritmo e “afundar”.
-- Antigravity testou clonagem offline (Qwen3-TTS, F5-TTS pt-BR, OmniVoice
-  pt-BR e Chatterbox V3 pt-BR); após avaliação do responsável, o projeto
-  passou a avaliar **vozes nativas pt-BR** sem clonagem via **Kokoro v1.0
-  ONNX** (Apache 2.0, offline, alinhado à ADR 003). Publicado na **Sala de
-  Exibição** (`https://ric-lab.github.io/ExpliCaF-/sala/`) o vídeo completo
-  de Pedro ([roteiro 60 s](editorial/pedro-60s.md), 1:10, 16 cenas
-  **fotorrealistas 35mm** sem rosto divino e **novo fecho impessoal sem
-  primeira pessoa “eu”**) com seletor instantâneo entre `pm_alex`, `pm_santa`
-  e `pf_dora`. O responsável informou que eventualmente vai querer aparecer
-  em vídeo (não precisa ser já).
-- **Edição conjunta**: o vídeo do Pedro também tem composição editável em
-  [composicoes/pedro](../composicoes/pedro/index.html) ([skill HyperFrames](skills/hyperframes.md),
-  [decisão 005](decisions/005-hyperframes-e-player.md)), ainda com pranchas
-  provisórias por código — próximo passo de integração: levar as pranchas
-  fotorrealistas 35mm do Antigravity e `take_N1.wav` para a composição via
-  novo acervo cifrado.
-- **Aguarda o responsável**: parecer sobre `Explicafe-Pedro-v2.html` (voz
-  natural sem PSOLA e fotorrealismo 35mm alinhado a Noé) e rascunho G; em
-  seguida, gerar nova tomada limpa de [Noé v2](editorial/noe-leitura.md) com
-  a janela `35–45 s`. Entregas sempre em player HTML. Consultar o
+**Próximo passo** · EF-008. Voz oficial e personagem principal definidos pelo
+responsável ([registro](handoffs/2026-12-18-voz-fenrir-e-peregrino.md)):
+- **Voz oficial:** **`Fenrir`** no **Gemini 3.8 Flash TTS** (Vertex AI, projeto
+  `explicafe`, atuação cena a cena via `speech_metadata.style` + `<short pause>`,
+  orçamento mensal de R$ 30 configurado). Os motores offline em CPU (Qwen3-TTS,
+  F5-TTS, OmniVoice, Chatterbox, Kokoro) e o Edge Neural foram descartados por
+  falta de interpretação dramática.
+- **Personagem principal (ícone do canal):** **O Peregrino**
+  (`preview/sala/peregrino.jpg`), interpretado pela voz **Fenrir**.
+- **Sala de Exibição atualizada** (`https://ric-lab.github.io/ExpliCaF-/sala/`):
+  apresenta `pedro-gemini-fenrir.mp4` (Pedro 35mm, 1:38, novo fecho impessoal sem
+  “eu”), a arte oficial de **O Peregrino** e `arca.mp4` (referência de arte).
+- **Edição conjunta**: [composicoes/pedro](../composicoes/pedro/index.html)
+  ([skill HyperFrames](skills/hyperframes.md),
+  [decisão 005](decisions/005-hyperframes-e-player.md)) continua disponível para
+  integração das pranchas 35mm e do áudio oficial `Fenrir`.
+- **Próximas entregas**: testar aparição/lip-sync com **O Peregrino** (e/ou
+  criador em tela dividida / gancho+fecho) usando a voz **Fenrir** e produzir
+  [Noé v2](editorial/noe-leitura.md) nesse mesmo padrão. Consultar também a
+  [validação offline](handoffs/2026-12-17-antigravity-validacao.md), o
   [piloto privado](handoffs/2026-12-17-piloto.md) e o
   [guia de produção](skills/piloto-curto.md).
 

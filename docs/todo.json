@@ -53,7 +53,7 @@
       "titulo": "Executar piloto audiovisual aprovado e validar em duas ferramentas",
       "responsavel": "Antigravity",
       "status": "em_andamento",
-      "progresso": "Voz oficial definida: Fenrir (Gemini 3.8 Flash TTS via Vertex AI, projeto explicafe, orçamento R$ 30/mês). Personagem principal definido: O Peregrino (preview/sala/peregrino.jpg). Pedro 35mm oficial publicado na Sala de Exibição (pedro-gemini-fenrir.mp4). Próximo passo: animar/integrar O Peregrino com lip-sync e produzir Noé v2.",
+      "progresso": "Formato oficial definido: 35mm cinematográfico puro + voz Fenrir (Gemini 3.8 Flash TTS via Vertex AI, orçamento R$ 30/mês) + O Peregrino como marca do canal. Fase 1 entregue na Sala de Exibição: Guia em Linha do Tempo da Santa Missa (missa-linha-do-tempo-fenrir.mp4, 18 marcos CNBB/IGMR). Próximo passo: Fase 2 (leituras dos Domingos Litúrgicos como preparo pré-Missa, valorizando a homilia paroquial).",
       "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/2"
     },
     {

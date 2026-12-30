@@ -26,6 +26,7 @@ mal compreendidos. Ao avançar, dê prioridade editorial a Jesus e ao Novo
 Testamento e use o Antigo Testamento para construir o contexto, preservando
 o sentido próprio de suas narrativas e o compromisso de cobrir todo o cânon.
 
+- [Guia Mestre & Linha do Tempo da Santa Missa (Fase 1)](missa-linha-do-tempo.md)
 - [Planejamento provisório dos seis primeiros episódios](episodios-iniciais.md)
 - [Biblioteca de referências e condições de uso](referencias.md)
 - [Skills editoriais](../skills/README.md)

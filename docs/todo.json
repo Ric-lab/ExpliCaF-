@@ -9,9 +9,9 @@
     {
       "id": "EF-002",
       "titulo": "Ativar GitHub Pages e confirmar a primeira publicação da prévia",
-      "responsavel": null,
-      "status": "bloqueada",
-      "bloqueio": "Aguardando configuração administrativa do GitHub Pages."
+      "responsavel": "Claude Code",
+      "status": "concluida",
+      "progresso": "Pages ativado com fonte GitHub Actions e ambiente github-pages liberado para preview (17/12). Deploy do commit 82a99cb concluído em https://ric-lab.github.io/ExpliCaF-/, com a sala em /sala/."
     },
     {
       "id": "EF-003",
@@ -44,15 +44,17 @@
     {
       "id": "EF-007",
       "titulo": "Decidir sobre o piloto da arquitetura audiovisual",
-      "responsavel": null,
-      "status": "a_fazer"
+      "responsavel": "Codex",
+      "status": "concluida",
+      "progresso": "Piloto privado de 30 segundos. Arquitetura definitiva em avaliação."
     },
     {
       "id": "EF-008",
       "titulo": "Executar piloto audiovisual aprovado e validar em duas ferramentas",
-      "responsavel": null,
-      "status": "bloqueada",
-      "bloqueio": "Aguardando aprovação em EF-007."
+      "responsavel": "Antigravity",
+      "status": "em_andamento",
+      "progresso": "Formato oficial definido: 35mm cinematográfico puro + voz Fenrir (Gemini 3.8 Flash TTS via Vertex AI, orçamento R$ 30/mês) + O Peregrino como marca do canal. Fase 1 entregue na Sala de Exibição: Guia em Linha do Tempo da Santa Missa (missa-linha-do-tempo-fenrir.mp4, 18 marcos CNBB/IGMR). Próximo passo: Fase 2 (leituras dos Domingos Litúrgicos como preparo pré-Missa, valorizando a homilia paroquial).",
+      "pr": "https://github.com/Ric-lab/ExpliCaF-/pull/2"
     },
     {
       "id": "EF-009",

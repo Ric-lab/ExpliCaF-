@@ -67,3 +67,4 @@ footer{margin-top:1rem;font-size:.82rem;color:var(--suave)}
 .etapas li{padding:.32rem 0;border-bottom:1px solid var(--linha)}
 .etapas li:last-child{border-bottom:0}
 @media(max-width:480px){.tabs{display:grid;grid-template-columns:1fr 1fr;gap:0}.tabs a{white-space:normal}}
+.sala{color:inherit;font-weight:600;text-decoration:none;border:1px solid currentColor;border-radius:99px;padding:6px 14px}

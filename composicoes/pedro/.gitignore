@@ -1,0 +1,9 @@
+# Mídia privada e saídas locais: nunca versionar.
+assets/
+renders/
+.hyperframes/
+node_modules/
+*.mp4
+*.wav
+*.mp3
+*.html.player

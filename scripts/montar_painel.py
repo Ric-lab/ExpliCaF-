@@ -89,6 +89,16 @@ def montar(raiz, destino, commit):
         origem = raiz / "preview" / nome
         exigir(origem.is_file() and not origem.is_symlink(), f"Arquivo do painel inválido: {nome}")
         shutil.copyfile(origem, destino / nome)
+    # Sala de exibição: vídeos em avaliação, publicados por decisão do responsável (005).
+    sala = raiz / "preview" / "sala"
+    if sala.is_dir():
+        for origem in sorted(sala.iterdir()):
+            exigir(origem.is_file() and not origem.is_symlink() and
+                   origem.suffix.lower() in {".html", ".mp4", ".jpg"} and
+                   re.fullmatch(r"[a-z0-9_-]+\.[a-z0-9]+", origem.name),
+                   f"Arquivo da sala inválido: {origem.name}")
+            (destino / "sala").mkdir(exist_ok=True)
+            shutil.copyfile(origem, destino / "sala" / origem.name)
     catalogo = carregar(raiz, "docs/editorial/episodios.json")["episodios"]
     episodios = []
     escopos = set()

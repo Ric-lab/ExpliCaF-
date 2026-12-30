@@ -21,6 +21,13 @@ class PainelPublico(unittest.TestCase):
             self.assertEqual(dados["commit"], "a" * 40)
             self.assertFalse((saida / "docs").exists())
 
+    def test_sala_de_exibicao_publicada(self):
+        with tempfile.TemporaryDirectory() as temporario:
+            saida = Path(temporario) / "site"
+            montar(RAIZ, saida, "local")
+            for nome in ("index.html", "pedro.mp4", "arca.mp4"):
+                self.assertTrue((saida / "sala" / nome).is_file(), nome)
+
     def test_publica_apenas_materiais_autorizados(self):
         with tempfile.TemporaryDirectory() as temporario:
             raiz = Path(temporario)

@@ -18,3 +18,9 @@ a voz após escuta, confirmar o executor e o renderizador visual, definir
 a guarda de ativos grandes irreproduzíveis e decidir a política de
 distribuição de binários. A publicação continua condicionada à aprovação
 do responsável e aos direitos de cada item.
+
+## Atualização de 17/12/2026
+
+O responsável autorizou o [piloto privado](../handoffs/2026-12-17-piloto.md)
+de 30 segundos e os guias compartilhados. Essa autorização se limita ao
+experimento. A escolha da arquitetura permanente continua em avaliação.

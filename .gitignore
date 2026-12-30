@@ -1,1 +1,17 @@
 __pycache__/
+.env*
+*.key
+*.zip
+*.bundle
+*.wav
+*.m4a
+*.mp3
+*.mp4
+*.gguf
+*.safetensors
+Explicafe-*.html
+scratch/
+continuidade/
+
+# Sala de exibição: vídeos em avaliação, abertos por decisão do responsável (decisão 005).
+!preview/sala/*.mp4
